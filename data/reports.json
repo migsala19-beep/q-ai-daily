@@ -514,5 +514,9 @@
   {
     "date": "2026-11-03",
     "summary": "### 执行摘要\n中文：\n- Agent 安全评估成研究热点\n- 自进化 Agent 隐藏规则学习受关注\n- 多模态语音情感识别评测新进展\n- AI 模型市场计算套利策略首现\n- ONNX Runtime 登 GitHub 热榜\n\nEnglish:\n- Agent safety evaluation emerges as a key research focus\n- Self-evolving a"
+  },
+  {
+    "date": "2026-11-22",
+    "summary": "### 执行摘要\n中文：\n- 今日 AI 专项资讯偏少，仅 GitHub Trending 有数据\n- AI 智能体（Agent）工程基建持续升温\n- PostHog 推出 AI 可观测性，面向 Agent 诊断\n- n8n 工作流自动化深度集成 AI 能力\n- 数据/基础设施工具（Polars、Airflow）仍是热点\n\nEnglish:\n- Sparse AI-specific news to"
   }
 ]

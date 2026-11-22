@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 | 2026-11-22</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:800px;margin:0 auto;padding:20px;background:#0a0a12;color:#e8e8e8;line-height:1.7}
+h1{color:#00d4aa;border-bottom:2px solid #00d4aa;padding-bottom:10px}
+h2{color:#00d4aa;margin-top:32px;font-size:1.3em}
+h3{color:#888;margin-top:24px;font-size:1em;border-bottom:1px solid #333;padding-bottom:6px}
+.card{background:#12121e;border-radius:14px;padding:20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,212,170,0.08)}
+a{color:#4ecdc4;text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:20px;list-style:none}
+li{margin:8px 0}
+li::before{content:"•";color:#00d4aa;margin-right:8px}
+.back{display:inline-block;margin-bottom:20px;color:#888}
+.tag{display:inline-block;background:#00d4aa20;color:#00d4aa;padding:2px 10px;border-radius:20px;font-size:12px;margin-right:6px}
+.empty{color:#666;font-style:italic}
+.en{color:#999;font-size:14px;margin-top:10px;padding:10px 0;border-top:1px dashed #333}
+.en-title{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.source-count{display:inline-block;background:#1a1a2e;color:#888;padding:2px 8px;border-radius:12px;font-size:12px;margin-left:8px}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← 返回首页</a>
+<h1>🔔 AI 日报 — 2026-11-22</h1>
+<div style="margin-bottom:20px">
+  <span class="tag">中英对照</span>
+  <span class="tag">执行摘要</span>
+  <span class="tag">深度研究</span>
+  <span class="tag">实践启发</span>
+</div>
+
+<div class="card">
+  <h2>📊 执行摘要</h2>
+  <div>- 今日 AI 专项资讯偏少，仅 GitHub Trending 有数据<br>- AI 智能体（Agent）工程基建持续升温<br>- PostHog 推出 AI 可观测性，面向 Agent 诊断<br>- n8n 工作流自动化深度集成 AI 能力<br>- 数据/基础设施工具（Polars、Airflow）仍是热点</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - Sparse AI-specific news today; only GitHub Trending yielded data.<br>- Agent infrastructure and observability continue to heat up.<br>- PostHog launches AI observability for agent diagnosis.<br>- n8n deepens native AI capabilities in workflow automation.<br>- Data/infra tooling (Polars, Airflow) remains hot.
+  </div>
+</div>
+
+<div class="card">
+  <h2>🔬 深度研究报告</h2>
+  <div>**趋势一：AI 智能体的"工程化基建"成为主战场。** 今日数据中最重要的信号是：AI 的重心正从"模型能力"转向"Agent 落地所需的周边设施"。PostHog 是典型案例——它把自己定位为"self-driving products"平台，核心卖点是 AI 可观测性（observability）：通过 session replay、error tracking、logs 等工具，捕获 Agent 运行所需的全部上下文，帮助开发者诊断问题、发现机会。这反映出 Agent 应用已从 demo 阶段进入生产排障阶段，"可观测性"成为刚需。<br><br>**趋势二：低代码/可视化 + AI 的工作流自动化平台加速普及。** n8n（400+ 集成、支持自托管）把原生 AI 能力嵌入可视化流程编排，让非专业开发者也能搭建 AI 驱动的自动化流程。结合 OWASP Web 安全测试指南上榜，可以预见：随着 AI Agent 被越来越多地嵌入业务流程，安全审计与合规测试将同步成为标配。实践者不妨关注"自动化编排 + AI + 安全测试"这一交叉地带的机会。今日 arXiv、HuggingFace、大厂博客均为空，建议明日关注模型研究动态以做平衡。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    **Trend 1: "Engineering infrastructure" for AI agents is becoming the main battleground.** Today's most significant signal is a shift from raw model capability toward the supporting stack agents need in production. PostHog is the clearest case — it positions itself as a "self-driving products" platform whose core value is AI observability: session replay, error tracking, and logs that capture the full context agents need to diagnose problems and ship fixes. This shows agent applications have moved from demos into production troubleshooting, making observability a hard requirement.<br><br>**Trend 2: Low-code/visual workflow platforms with native AI are accelerating.** n8n (400+ integrations, self-hostable) embeds AI directly into visual workflow orchestration, letting non-specialists build AI-driven automation. Combined with OWASP's Web Security Testing Guide trending, it's clear that as agents are embedded into business processes, security auditing will become a standard companion. Watch the intersection of "orchestration + AI + security testing." Note: arXiv, HuggingFace, and big-tech blogs returned no data today, so research-side coverage is limited.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💡 实践启发</h2>
+  <div>- 关注 Agent 可观测性方向：PostHog 的模式提示，做 Agent 项目时应从第一天就接入日志回放与错误追踪，理由：生产排障成本远高于预防成本。<br>- 用 n8n 搭一个个人 AI 自动化工作流（如每日资讯摘要），理由：低代码上手快，能直观理解 Agent 编排逻辑。<br>- 学习 OWASP WSTG 基础，给自己的 AI 应用做一次安全自查，理由：OWASP 已把 LLM 应用安全列入 Top 10，传统 Web 测试方法依然适用。<br>- 考虑用 Polars 替代 pandas 处理本地数据，理由：Rust 引擎性能数倍提升，API 与 pandas 接近，迁移成本低。<br>- 明日重点补抓 arXiv 和 HuggingFace 数据，理由：今日学术侧为空，模型研究趋势需要双向验证。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - Invest in agent observability from day one (logging, replay, error tracking) — PostHog's rise shows production troubleshooting costs far more than prevention.<br>- Build a personal AI automation workflow with n8n (e.g., daily news digest) — low-code and fast, ideal for learning agent orchestration hands-on.<br>- Run a security self-audit on your AI app using OWASP WSTG — LLM apps remain web apps; classic testing methods still apply.<br>- Try Polars instead of pandas for local data work — Rust engine, pandas-like API, major performance gains at low migration cost.<br>- Recapture arXiv and HuggingFace data tomorrow — today's academic sources were empty, so model-side trends need two-sided verification.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💬 原始资讯</h2>
+
+  <h3>GitHub Trending <span class="source-count">8 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://github.com/apache/airflow" target="_blank" style="font-weight:600">apache/airflow</a>
+            <span style="color:#888;font-size:13px"> — Apache Airflow - A platform to programmatically author, schedule, and monitor workflows</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/sveltejs/svelte" target="_blank" style="font-weight:600">sveltejs/svelte</a>
+            <span style="color:#888;font-size:13px"> — web development for the rest of us</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/pola-rs/polars" target="_blank" style="font-weight:600">pola-rs/polars</a>
+            <span style="color:#888;font-size:13px"> — Extremely fast Query Engine for DataFrames, written in Rust</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/nats-io/nats-server" target="_blank" style="font-weight:600">nats-io/nats-server</a>
+            <span style="color:#888;font-size:13px"> — High-Performance server for NATS.io, the cloud and edge native messaging system.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/OWASP/wstg" target="_blank" style="font-weight:600">OWASP/wstg</a>
+            <span style="color:#888;font-size:13px"> — The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/PostHog/posthog" target="_blank" style="font-weight:600">PostHog/posthog</a>
+            <span style="color:#888;font-size:13px"> — 🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/n8n-io/n8n" target="_blank" style="font-weight:600">n8n-io/n8n</a>
+            <span style="color:#888;font-size:13px"> — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/rustdesk/rustdesk" target="_blank" style="font-weight:600">rustdesk/rustdesk</a>
+            <span style="color:#888;font-size:13px"> — An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</span>
+        </li></ul>
+
+  <h3>arXiv 论文 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>HuggingFace Papers <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>大厂博客 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+</div>
+
+<footer style="text-align:center;color:#555;margin-top:40px">
+  生成于 2026-11-22 08:00 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+</footer>
+</body>
+</html>
