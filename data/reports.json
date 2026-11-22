@@ -517,6 +517,6 @@
   },
   {
     "date": "2026-11-22",
-    "summary": "### 执行摘要\n中文：\n- 今日 AI 专项资讯偏少，仅 GitHub Trending 有数据\n- AI 智能体（Agent）工程基建持续升温\n- PostHog 推出 AI 可观测性，面向 Agent 诊断\n- n8n 工作流自动化深度集成 AI 能力\n- 数据/基础设施工具（Polars、Airflow）仍是热点\n\nEnglish:\n- Sparse AI-specific news to"
+    "summary": "### 执行摘要\n中文：\n- AI 与工作流自动化深度融合，n8n、PostHog 双双上榜\n- Rust 高性能工具持续火热，Polars、RustDesk 受追捧\n- 开发者工具链加速 AI 化，可观测性成为新标配\n- 安全与开源基础设施关注度不减，OWASP 指南上榜\n\nEnglish:\n- AI and workflow automation are deeply converging, "
   }
 ]
