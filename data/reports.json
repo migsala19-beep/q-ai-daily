@@ -518,5 +518,9 @@
   {
     "date": "2026-11-22",
     "summary": "### 执行摘要\n中文：\n- AI 与工作流自动化深度融合，n8n、PostHog 双双上榜\n- Rust 高性能工具持续火热，Polars、RustDesk 受追捧\n- 开发者工具链加速 AI 化，可观测性成为新标配\n- 安全与开源基础设施关注度不减，OWASP 指南上榜\n\nEnglish:\n- AI and workflow automation are deeply converging, "
+  },
+  {
+    "date": "2026-11-29",
+    "summary": "### 执行摘要\n中文：\n1. AI工作流编排与Agent工具霸榜\n2. AI可观测性成自驱动产品标配\n3. Rust重写高性能数据基础设施\n4. 自托管开源替代方案持续升温\n5. 论文与大厂博客源今日静默\n\nEnglish:\n1. AI workflow orchestration and agent tooling dominate trending\n2. AI observability b"
   }
 ]
