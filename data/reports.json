@@ -525,6 +525,6 @@
   },
   {
     "date": "2026-11-30",
-    "summary": "### 执行摘要\n中文：\n- n8n与Airflow霸榜，AI工作流编排成基础设施\n- PostHog推AI可观测性，Agent调试运维一体化\n- Polars用Rust重写引擎，性能碾压传统Pandas\n- 自托管远程桌面RustDesk上榜，数据主权受重视\n- OWASP更新Web安全指南，AI应用安全需前置\n\nEnglish:\n- n8n and Airflow top trending, "
+    "summary": "### 执行摘要\n中文：\n- PostHog转型\"自驱动产品\"平台，押注AI Agent\n- AI可观测性成开发者工具新赛道\n- n8n原生AI能力+400集成，自动化升温\n- Rust数据引擎Polars持续登榜\n- 工作流编排是AI落地的隐形基石\n\nEnglish:\n- PostHog pivots to \"self-driving products,\" betting on AI agent"
   }
 ]

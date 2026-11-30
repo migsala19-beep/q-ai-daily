@@ -35,28 +35,28 @@ li::before{content:"•";color:#00d4aa;margin-right:8px}
 
 <div class="card">
   <h2>📊 执行摘要</h2>
-  <div>- n8n与Airflow霸榜，AI工作流编排成基础设施<br>- PostHog推AI可观测性，Agent调试运维一体化<br>- Polars用Rust重写引擎，性能碾压传统Pandas<br>- 自托管远程桌面RustDesk上榜，数据主权受重视<br>- OWASP更新Web安全指南，AI应用安全需前置</div>
+  <div>- PostHog转型"自驱动产品"平台，押注AI Agent<br>- AI可观测性成开发者工具新赛道<br>- n8n原生AI能力+400集成，自动化升温<br>- Rust数据引擎Polars持续登榜<br>- 工作流编排是AI落地的隐形基石</div>
   <div class="en">
     <div class="en-title">English</div>
-    - n8n and Airflow top trending, AI workflow orchestration becomes core infra<br>- PostHog launches AI observability, unifying agent debugging and operations<br>- Polars rewrites engine in Rust, outperforming traditional Pandas<br>- Self-hosted RustDesk trends, highlighting data sovereignty concerns<br>- OWASP updates web security guide, making AI security a priority
+    - PostHog pivots to "self-driving products," betting on AI agents<br>- AI observability emerges as a new developer-tool battleground<br>- n8n gains traction with native AI + 400 integrations<br>- Rust-based Polars query engine stays on trending<br>- Workflow orchestration is the hidden backbone of AI deployment
   </div>
 </div>
 
 <div class="card">
   <h2>🔬 深度研究报告</h2>
-  <div>趋势一：AI工作流编排平台正成为新基础设施。n8n以400+集成和原生AI能力上榜，Apache Airflow作为老牌编排工具持续火热，两者共同指向一个事实：企业不再满足于单次LLM调用，而是需要将Agent、工具链、数据源串成可复用的自动化流水线。PostHog提出的"Self-driving Products"更进一步，通过AI可观测性捕获Agent全链路上下文，实现自动诊断与修复，标志着AI应用从人工运维迈向自动驾驶。<br><br>趋势二：高性能数据基座与隐私工具受到双重追捧。Polars用Rust重写DataFrame引擎，在多核并行与内存效率上远超Pandas，成为AI数据预处理的首选。与此同时，RustDesk作为TeamViewer的开源自托管替代品上榜，反映出在AI时代，开发者对数据隐私和自主可控的极致追求。</div>
+  <div>趋势一：AI可观测性与AgentOps兴起。PostHog将自身重新定位为"构建自驱动产品的领先平台"，其逻辑在于：当产品由AI Agent驱动时，传统分析工具不再够用——必须通过AI observability、session replay、错误追踪等手段捕获Agent所需的全部上下文，让Agent自主诊断问题、发现机会并交付修复，且可从Slack、Web、桌面或MCP全程操控。这代表"AI运维AI"的新范式正在形成。<br><br>趋势二：工作流自动化平台的AI原生化。n8n以fair-code模式提供原生AI能力，将可视化拖拽与自定义代码结合，400+集成使其成为连接大模型与企业系统的桥梁。同时Apache Airflow长期霸榜说明：无论AI应用形态如何演变，底层工作流编排与高速数据管道（如Rust编写的Polars）仍是AI规模化落地的关键基础设施。</div>
   <div class="en">
     <div class="en-title">English</div>
-    Trend 1: AI workflow orchestration platforms are emerging as the new infrastructure. n8n, with 400+ integrations and native AI capabilities, alongside the enduring popularity of Apache Airflow, points to a clear shift: enterprises are moving beyond single LLM calls toward reusable automated pipelines that chain agents, tools, and data sources. PostHog's "Self-driving Products" vision goes further—using AI observability to capture full agent context for automatic diagnosis and repair, marking the evolution from manual ops to autonomous operation.<br><br>Trend 2: High-performance data infrastructure and privacy-first tools are gaining dual traction. Polars rewrites the DataFrame engine in Rust, vastly outperforming Pandas in parallelism and memory efficiency, making it the go-to for AI data preprocessing. Meanwhile, RustDesk's appearance as a self-hosted TeamViewer alternative underscores developers' growing demand for data sovereignty and control in the AI era.
+    Trend 1: AI Observability & AgentOps. PostHog has repositioned itself as "the leading platform for building self-driving products." The underlying logic: when products are driven by AI agents, traditional analytics fall short. AI observability, session replay, and error tracking capture the full context agents need to diagnose problems, uncover opportunities, and ship fixes — all steerable from Slack, web, desktop, or MCP. This signals an emerging paradigm: AI operating AI.<br><br>Trend 2: Workflow platforms going AI-native. n8n combines visual building with custom code, native AI capabilities, and 400+ integrations under a fair-code license, acting as a bridge between LLMs and enterprise systems. Meanwhile, Apache Airflow's persistent trending presence confirms that workflow orchestration and fast data pipelines (e.g., Rust-based Polars) remain the critical infrastructure for scaling AI, regardless of how the application layer evolves. Together they suggest the real moat is shifting from models to the plumbing around them.
   </div>
 </div>
 
 <div class="card">
   <h2>💡 实践启发</h2>
-  <div>1. 用n8n搭建个人AI自动化：零代码串联日报生成、邮件摘要与消息推送，适合非工程师快速上手。<br>2. 将Pandas迁移至Polars：处理10万行以上数据时性能提升10倍，本地大文件分析首选。<br>3. 自托管PostHog监控AI应用：兼顾隐私保护与Session Replay、错误追踪等调试能力。<br>4. 学习Airflow编排多步Agent：把复杂LLM调用拆成可重试、可观测的任务节点。<br>5. 对照OWASP WSTG审计AI安全：提示注入、数据泄露等新型风险应纳入常规测试。</div>
+  <div>1. 为自有AI应用补齐可观测性：参考PostHog思路记录Agent决策链路，便于诊断与快速迭代。<br>2. 用n8n搭建轻量AI流水线：可视化+代码混合模式，低成本验证自动化想法。<br>3. 数据处理从Pandas迁移到Polars：Rust引擎快10-50倍，为AI分析/训练提速。<br>4. 提前布局MCP生态：PostHog已支持MCP操控，Agent工具链是下一个流量入口。<br>5. 用Airflow编排定时AI任务：如每日资讯抓取与报告生成，实现无人值守运行。</div>
   <div class="en">
     <div class="en-title">English</div>
-    1. Build personal AI automation with n8n: chain daily briefings, email summaries, and notifications with zero code—ideal for non-engineers.<br>2. Migrate from Pandas to Polars: 10x performance on 100K+ rows, the top choice for local large-scale data analysis.<br>3. Self-host PostHog for AI monitoring: balance privacy with session replay and error tracking for debugging.<br>4. Learn Airflow to orchestrate multi-step agents: break complex LLM calls into retryable, observable task nodes.<br>5. Audit AI security against OWASP WSTG: prompt injection and data leakage should be part of your standard testing checklist.
+    1. Add observability to your own AI apps: follow PostHog's approach to log agent decision traces for easier debugging and iteration.<br>2. Build lightweight AI pipelines with n8n: the visual-plus-code model lets you validate automation ideas at low cost.<br>3. Migrate data processing from Pandas to Polars: the Rust engine is 10-50x faster, speeding up AI analysis and training prep.<br>4. Get ahead on the MCP ecosystem: PostHog already supports MCP-based control — agent toolchains are the next entry point.<br>5. Orchestrate scheduled AI jobs with Airflow: e.g., daily news scraping and report generation, running fully unattended.
   </div>
 </div>
 
