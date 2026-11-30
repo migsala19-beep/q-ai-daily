@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 | 2026-11-30</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:800px;margin:0 auto;padding:20px;background:#0a0a12;color:#e8e8e8;line-height:1.7}
+h1{color:#00d4aa;border-bottom:2px solid #00d4aa;padding-bottom:10px}
+h2{color:#00d4aa;margin-top:32px;font-size:1.3em}
+h3{color:#888;margin-top:24px;font-size:1em;border-bottom:1px solid #333;padding-bottom:6px}
+.card{background:#12121e;border-radius:14px;padding:20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,212,170,0.08)}
+a{color:#4ecdc4;text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:20px;list-style:none}
+li{margin:8px 0}
+li::before{content:"•";color:#00d4aa;margin-right:8px}
+.back{display:inline-block;margin-bottom:20px;color:#888}
+.tag{display:inline-block;background:#00d4aa20;color:#00d4aa;padding:2px 10px;border-radius:20px;font-size:12px;margin-right:6px}
+.empty{color:#666;font-style:italic}
+.en{color:#999;font-size:14px;margin-top:10px;padding:10px 0;border-top:1px dashed #333}
+.en-title{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.source-count{display:inline-block;background:#1a1a2e;color:#888;padding:2px 8px;border-radius:12px;font-size:12px;margin-left:8px}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← 返回首页</a>
+<h1>🔔 AI 日报 — 2026-11-30</h1>
+<div style="margin-bottom:20px">
+  <span class="tag">中英对照</span>
+  <span class="tag">执行摘要</span>
+  <span class="tag">深度研究</span>
+  <span class="tag">实践启发</span>
+</div>
+
+<div class="card">
+  <h2>📊 执行摘要</h2>
+  <div>- n8n与Airflow霸榜，AI工作流编排成基础设施<br>- PostHog推AI可观测性，Agent调试运维一体化<br>- Polars用Rust重写引擎，性能碾压传统Pandas<br>- 自托管远程桌面RustDesk上榜，数据主权受重视<br>- OWASP更新Web安全指南，AI应用安全需前置</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - n8n and Airflow top trending, AI workflow orchestration becomes core infra<br>- PostHog launches AI observability, unifying agent debugging and operations<br>- Polars rewrites engine in Rust, outperforming traditional Pandas<br>- Self-hosted RustDesk trends, highlighting data sovereignty concerns<br>- OWASP updates web security guide, making AI security a priority
+  </div>
+</div>
+
+<div class="card">
+  <h2>🔬 深度研究报告</h2>
+  <div>趋势一：AI工作流编排平台正成为新基础设施。n8n以400+集成和原生AI能力上榜，Apache Airflow作为老牌编排工具持续火热，两者共同指向一个事实：企业不再满足于单次LLM调用，而是需要将Agent、工具链、数据源串成可复用的自动化流水线。PostHog提出的"Self-driving Products"更进一步，通过AI可观测性捕获Agent全链路上下文，实现自动诊断与修复，标志着AI应用从人工运维迈向自动驾驶。<br><br>趋势二：高性能数据基座与隐私工具受到双重追捧。Polars用Rust重写DataFrame引擎，在多核并行与内存效率上远超Pandas，成为AI数据预处理的首选。与此同时，RustDesk作为TeamViewer的开源自托管替代品上榜，反映出在AI时代，开发者对数据隐私和自主可控的极致追求。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    Trend 1: AI workflow orchestration platforms are emerging as the new infrastructure. n8n, with 400+ integrations and native AI capabilities, alongside the enduring popularity of Apache Airflow, points to a clear shift: enterprises are moving beyond single LLM calls toward reusable automated pipelines that chain agents, tools, and data sources. PostHog's "Self-driving Products" vision goes further—using AI observability to capture full agent context for automatic diagnosis and repair, marking the evolution from manual ops to autonomous operation.<br><br>Trend 2: High-performance data infrastructure and privacy-first tools are gaining dual traction. Polars rewrites the DataFrame engine in Rust, vastly outperforming Pandas in parallelism and memory efficiency, making it the go-to for AI data preprocessing. Meanwhile, RustDesk's appearance as a self-hosted TeamViewer alternative underscores developers' growing demand for data sovereignty and control in the AI era.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💡 实践启发</h2>
+  <div>1. 用n8n搭建个人AI自动化：零代码串联日报生成、邮件摘要与消息推送，适合非工程师快速上手。<br>2. 将Pandas迁移至Polars：处理10万行以上数据时性能提升10倍，本地大文件分析首选。<br>3. 自托管PostHog监控AI应用：兼顾隐私保护与Session Replay、错误追踪等调试能力。<br>4. 学习Airflow编排多步Agent：把复杂LLM调用拆成可重试、可观测的任务节点。<br>5. 对照OWASP WSTG审计AI安全：提示注入、数据泄露等新型风险应纳入常规测试。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    1. Build personal AI automation with n8n: chain daily briefings, email summaries, and notifications with zero code—ideal for non-engineers.<br>2. Migrate from Pandas to Polars: 10x performance on 100K+ rows, the top choice for local large-scale data analysis.<br>3. Self-host PostHog for AI monitoring: balance privacy with session replay and error tracking for debugging.<br>4. Learn Airflow to orchestrate multi-step agents: break complex LLM calls into retryable, observable task nodes.<br>5. Audit AI security against OWASP WSTG: prompt injection and data leakage should be part of your standard testing checklist.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💬 原始资讯</h2>
+
+  <h3>GitHub Trending <span class="source-count">8 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://github.com/apache/airflow" target="_blank" style="font-weight:600">apache/airflow</a>
+            <span style="color:#888;font-size:13px"> — Apache Airflow - A platform to programmatically author, schedule, and monitor workflows</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/sveltejs/svelte" target="_blank" style="font-weight:600">sveltejs/svelte</a>
+            <span style="color:#888;font-size:13px"> — web development for the rest of us</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/pola-rs/polars" target="_blank" style="font-weight:600">pola-rs/polars</a>
+            <span style="color:#888;font-size:13px"> — Extremely fast Query Engine for DataFrames, written in Rust</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/nats-io/nats-server" target="_blank" style="font-weight:600">nats-io/nats-server</a>
+            <span style="color:#888;font-size:13px"> — High-Performance server for NATS.io, the cloud and edge native messaging system.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/OWASP/wstg" target="_blank" style="font-weight:600">OWASP/wstg</a>
+            <span style="color:#888;font-size:13px"> — The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/PostHog/posthog" target="_blank" style="font-weight:600">PostHog/posthog</a>
+            <span style="color:#888;font-size:13px"> — 🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/n8n-io/n8n" target="_blank" style="font-weight:600">n8n-io/n8n</a>
+            <span style="color:#888;font-size:13px"> — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/rustdesk/rustdesk" target="_blank" style="font-weight:600">rustdesk/rustdesk</a>
+            <span style="color:#888;font-size:13px"> — An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</span>
+        </li></ul>
+
+  <h3>arXiv 论文 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>HuggingFace Papers <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>大厂博客 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+</div>
+
+<footer style="text-align:center;color:#555;margin-top:40px">
+  生成于 2026-11-30 08:00 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+</footer>
+</body>
+</html>

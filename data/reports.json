@@ -522,5 +522,9 @@
   {
     "date": "2026-11-29",
     "summary": "### 执行摘要\n中文：\n1. AI工作流编排与Agent工具霸榜\n2. AI可观测性成自驱动产品标配\n3. Rust重写高性能数据基础设施\n4. 自托管开源替代方案持续升温\n5. 论文与大厂博客源今日静默\n\nEnglish:\n1. AI workflow orchestration and agent tooling dominate trending\n2. AI observability b"
+  },
+  {
+    "date": "2026-11-30",
+    "summary": "### 执行摘要\n中文：\n- n8n与Airflow霸榜，AI工作流编排成基础设施\n- PostHog推AI可观测性，Agent调试运维一体化\n- Polars用Rust重写引擎，性能碾压传统Pandas\n- 自托管远程桌面RustDesk上榜，数据主权受重视\n- OWASP更新Web安全指南，AI应用安全需前置\n\nEnglish:\n- n8n and Airflow top trending, "
   }
 ]
