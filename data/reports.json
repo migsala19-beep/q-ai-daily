@@ -529,6 +529,6 @@
   },
   {
     "date": "2026-12-01",
-    "summary": "### 执行摘要\n中文：\n- PostHog推出AI可观测性平台，让产品具备自我诊断能力\n- n8n原生AI能力升级，工作流自动化进入智能体时代\n- Trident三LLM架构发布，解决Agentic AI安全盲区\n- Polars Rust查询引擎持续领跑，大数据处理性能再突破\n- 社会世界模型论文亮相，AI虚拟社会构建获新范式\n\nEnglish:\n- PostHog launches AI o"
+    "summary": "### 执行摘要\n中文：\n- Agentic AI 安全与观测成新基建\n- 工作流平台全面原生集成 AI\n- 持久世界模型走向可玩社会\n- 自托管开源方案持续升温\n- 高性能 Rust 数据栈受追捧\n\nEnglish:\n- Agentic AI shifts to production: observability (PostHog) and orchestration (n8n) become "
   }
 ]

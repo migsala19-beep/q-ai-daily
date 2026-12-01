@@ -35,28 +35,28 @@ li::before{content:"•";color:#00d4aa;margin-right:8px}
 
 <div class="card">
   <h2>📊 执行摘要</h2>
-  <div>- PostHog推出AI可观测性平台，让产品具备自我诊断能力<br>- n8n原生AI能力升级，工作流自动化进入智能体时代<br>- Trident三LLM架构发布，解决Agentic AI安全盲区<br>- Polars Rust查询引擎持续领跑，大数据处理性能再突破<br>- 社会世界模型论文亮相，AI虚拟社会构建获新范式</div>
+  <div>- Agentic AI 安全与观测成新基建<br>- 工作流平台全面原生集成 AI<br>- 持久世界模型走向可玩社会<br>- 自托管开源方案持续升温<br>- 高性能 Rust 数据栈受追捧</div>
   <div class="en">
     <div class="en-title">English</div>
-    - PostHog launches AI observability platform enabling self-diagnosing products<br>- n8n upgrades native AI capabilities, workflow automation enters agent era<br>- Trident tri-LLM architecture released, addressing Agentic AI security blind spots<br>- Polars Rust query engine continues to lead, big data processing performance breaks through<br>- Social world models paper debuts, new paradigm for AI virtual society construction
+    - Agentic AI shifts to production: observability (PostHog) and orchestration (n8n) become core infra.<br>- Security for dynamic agent systems rises: Trident targets indirect prompt injection.<br>- Social world models point toward persistent, playable virtual societies.<br>- Self-hosted, fair-code tooling (n8n, RustDesk, PostHog) keeps gaining momentum.<br>- Rust-built data engines (Polars) remain a hot performance bet.
   </div>
 </div>
 
 <div class="card">
   <h2>🔬 深度研究报告</h2>
-  <div>今日资讯凸显两大趋势：一是AI Agent安全架构成为研究热点。arXiv论文《Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems》提出三LLM协同架构，专门针对数据依赖型任务中间接提示注入攻击的防御，通过规划、执行、验证三模型分离，解决当前Agentic AI在不可信数据环境下的安全隐患。二是AI原生可观测性平台崛起。PostHog在GitHub Trending中强调其"self-driving products"定位，将AI observability、analytics、session replay等工具整合，让AI Agent能自主诊断问题、发现机会并修复缺陷，标志着AI应用从"人工监控"向"自主运维"范式转变。</div>
+  <div>当 agent 被允许依据外部不可信数据决定下一步动作时，工程重心正从"能用"转向"可控、可观测、可测试"。PostHog 把自己定位为 self-driving products 平台，强调 AI observability，本质是把会话回放、日志、实验与 agent 轨迹统一成可诊断的上下文，让问题能被定位、机会能被量化。n8n 则以 fair-code 提供原生 AI 能力与 400+ 集成，让可视编排与自定义代码并存，适合把 agent 嵌入真实业务流。安全侧，Trident 提出 tri-LLM 架构应对动态 agentic 系统的间接提示注入：用一个模型生成、一个模型校验、一个模型裁决，把"信任"从单点移到分层验证。这与 OWASP WSTG 的思路相通——安全不是上线前一次性测试，而是贯穿数据、工具调用与输出回传的持续过程。建议把注入护栏、轨迹观测与红队用例作为 agent 上线最小三件套；能力强一分，事故半径也大一分。</div>
   <div class="en">
     <div class="en-title">English</div>
-    Today's news highlights two major trends: First, AI Agent security architecture becomes a research hotspot. The arXiv paper "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems" proposes a tri-LLM collaborative architecture specifically defending against indirect prompt injection attacks in data-dependent tasks. By separating planning, execution, and verification across three models, it addresses security vulnerabilities of current Agentic AI in untrusted data environments. Second, AI-native observability platforms are rising. PostHog on GitHub Trending emphasizes its "self-driving products" positioning, integrating AI observability, analytics, and session replay tools, enabling AI Agents to autonomously diagnose problems, uncover opportunities, and ship fixes—marking a paradigm shift from "manual monitoring" to "autonomous operations" for AI applications.
+    Once agents are allowed to let external, untrusted data shape their next action, the engineering focus shifts from "it works" to "it is controllable, observable, and testable." PostHog now brands itself as a platform for self-driving products, emphasizing AI observability: it unifies session replay, logs, experiments, and agent traces into one diagnostic context so failures can be located and opportunities quantified. n8n pairs a fair-code model with native AI and 400+ integrations, letting visual orchestration coexist with custom code, which fits embedding agents into real business flows. On security, Trident proposes a tri-LLM architecture for dynamic agentic systems against indirect prompt injection: one model generates, one verifies, one adjudicates, moving trust from a single point to layered checks. This echoes OWASP WSTG's lesson that security is a continuous process across data, tool calls, and outputs, not a one-off pre-launch test. Treat injection guardrails, trace observability, and red-team cases as the minimum trio before shipping any agent; every gain in capability widens the blast radius of a failure.
   </div>
 </div>
 
 <div class="card">
   <h2>💡 实践启发</h2>
-  <div>- 评估现有AI工作流的安全基线，参考Trident架构引入多模型验证层<br>- 试用PostHog的AI observability功能，建立Agent行为追踪与异常告警机制<br>- 将n8n或Airflow与LLM结合，构建自动化数据管道与智能分析流水线<br>- 用Polars替代Pandas处理大规模AI训练数据，提升数据预处理效率<br>- 关注社会世界模型进展，探索多智能体仿真在业务场景中的应用可能</div>
+  <div>- 给自研 agent 接入 AI 可观测性（参考 PostHog）：agent 故障难复现，需全链路轨迹定位。<br>- 用 n8n 编排重复业务流程：原生 AI + 400 集成，低代码叠加自定义代码落地快。<br>- 在 agent 管道加提示注入护栏（参考 Trident）：外部数据会驱动动作，必须分层校验。<br>- 关键场景优先自托管（RustDesk/PostHog self-host）：数据不出域，降低合规与成本风险。<br>- 大数据处理用 Polars 替换 Pandas：Rust 引擎带来数量级性能提升，适合日报管道。</div>
   <div class="en">
     <div class="en-title">English</div>
-    - Evaluate security baselines of existing AI workflows, consider introducing multi-model verification layers referencing Trident architecture<br>- Trial PostHog's AI observability features to establish Agent behavior tracking and anomaly alerting mechanisms<br>- Combine n8n or Airflow with LLMs to build automated data pipelines and intelligent analysis workflows<br>- Replace Pandas with Polars for large-scale AI training data processing to improve preprocessing efficiency<br>- Monitor social world model progress and explore multi-agent simulation applications in business scenarios
+    - Add AI observability to in-house agents (see PostHog): agent failures are hard to reproduce without full traces.<br>- Orchestrate repetitive workflows with n8n: native AI plus 400+ integrations ships fast via low-code plus custom code.<br>- Add prompt-injection guardrails to agent pipelines (see Trident): external data drives actions, so verify in layers.<br>- Prefer self-hosting for sensitive cases (RustDesk, self-hosted PostHog): keep data in-domain to cut compliance and cost risk.<br>- Swap Pandas for Polars in heavy jobs: the Rust engine gives order-of-magnitude speedups, ideal for daily pipelines.
   </div>
 </div>
 
