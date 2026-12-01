@@ -526,5 +526,9 @@
   {
     "date": "2026-11-30",
     "summary": "### 执行摘要\n中文：\n- PostHog转型\"自驱动产品\"平台，押注AI Agent\n- AI可观测性成开发者工具新赛道\n- n8n原生AI能力+400集成，自动化升温\n- Rust数据引擎Polars持续登榜\n- 工作流编排是AI落地的隐形基石\n\nEnglish:\n- PostHog pivots to \"self-driving products,\" betting on AI agent"
+  },
+  {
+    "date": "2026-12-01",
+    "summary": "### 执行摘要\n中文：\n- PostHog推出AI可观测性平台，让产品具备自我诊断能力\n- n8n原生AI能力升级，工作流自动化进入智能体时代\n- Trident三LLM架构发布，解决Agentic AI安全盲区\n- Polars Rust查询引擎持续领跑，大数据处理性能再突破\n- 社会世界模型论文亮相，AI虚拟社会构建获新范式\n\nEnglish:\n- PostHog launches AI o"
   }
 ]
