@@ -533,6 +533,6 @@
   },
   {
     "date": "2026-12-02",
-    "summary": "### 执行摘要\n中文：\n- AI Agent 可信监控成研究热点\n- PostHog 主打 AI 可观测性平台\n- n8n 原生 AI 能力持续霸榜\n- 长文本图像生成迎来新基准\n- Rust 数据引擎 Polars 持续走热\n\nEnglish:\n- Trustworthy AI agent monitoring emerges as a research hotspot\n- PostHog b"
+    "summary": "### 执行摘要\n中文：\n- PostHog 登顶 GitHub，AI 可观测性成焦点\n- n8n 原生 AI 工作流，400+ 集成持续走热\n- Agent 安全监控进入真实漏洞复现评测\n- LLM 后训练引入 Plackett-Luce 排序监督\n- 长文本文生图基准 TextCanvasBench 发布\n\nEnglish:\n- PostHog tops GitHub Trending wit"
   }
 ]

@@ -35,28 +35,28 @@ li::before{content:"•";color:#00d4aa;margin-right:8px}
 
 <div class="card">
   <h2>📊 执行摘要</h2>
-  <div>- AI Agent 可信监控成研究热点<br>- PostHog 主打 AI 可观测性平台<br>- n8n 原生 AI 能力持续霸榜<br>- 长文本图像生成迎来新基准<br>- Rust 数据引擎 Polars 持续走热</div>
+  <div>- PostHog 登顶 GitHub，AI 可观测性成焦点<br>- n8n 原生 AI 工作流，400+ 集成持续走热<br>- Agent 安全监控进入真实漏洞复现评测<br>- LLM 后训练引入 Plackett-Luce 排序监督<br>- 长文本文生图基准 TextCanvasBench 发布</div>
   <div class="en">
     <div class="en-title">English</div>
-    - Trustworthy AI agent monitoring emerges as a research hotspot<br>- PostHog bets on AI observability for self-driving products<br>- n8n's native AI capabilities keep dominating GitHub<br>- TextCanvasBench sets a new bar for long-text image generation<br>- Rust-based data engine Polars keeps gaining traction
+    - PostHog tops GitHub Trending with AI observability for "self-driving products"<br>- n8n gains momentum with native AI workflow automation and 400+ integrations<br>- Agent safety monitoring tested on real-vulnerability reproduction tasks<br>- LLM post-training shifts toward Plackett-Luce ranked-group supervision<br>- TextCanvasBench released for long-text, complex image generation evaluation
   </div>
 </div>
 
 <div class="card">
   <h2>🔬 深度研究报告</h2>
-  <div>趋势一：AI Agent 的可信监控与可观测性体系正在成型。随着 Agent 进入生产环境，"如何监控不可信模型"成为显学。arXiv 论文《Monitoring Untrusted Cyber-Offense Agents》在真实漏洞复现任务（CyberGym 300  episodes）上评估了基于思维链的 trusted monitoring，揭示了纯 CoT 监控的局限；StateForge 则通过状态变更合成可验证的长周期工具调用数据，为 Agent 评测提供了新范式。产业侧，PostHog 将 AI observability 与 session replay、error tracking 打包，让开发者能诊断 Agent 行为并"自驱动"修复。安全监控、可验证数据、可观测性三件套正成为 Agent 基础设施标配。<br><br>趋势二：工作流平台的 AI 原生化。n8n 以"fair-code + 原生 AI + 400+ 集成"持续霸榜，Airflow 依旧长青，说明企业真正需要的是"可视化编排 + 自定义代码 + AI 节点"的混合范式，AI 节点与传统调度系统的融合值得持续关注。</div>
+  <div>趋势一：AI Agent 工程化全栈成型。今日信号高度集中：PostHog（github.com/PostHog/posthog）定位"自驾驶产品"，用 AI observability、session replay、error tracking 捕获 agent 所需上下文，让其自主诊断问题、提交修复，并可从 Slack、桌面或 MCP 统一操控；n8n（github.com/n8n-io/n8n）将 AI 能力原生嵌入可视化工作流，400+ 集成大幅降低编排门槛。训练侧，StateForge 提出为工具使用型 agent 合成"可验证的长程数据"；安全侧，arXiv:2611.38092 在 CyberGym 上用 300 个真实漏洞复现 episode 检验 trusted monitoring，实证回应 CoT 监控之争。可观测、编排、数据、安全四环齐备，Agent 正从 demo 走向生产。<br><br>趋势二：监督与评测同步精细化。arXiv:2611.38105 基于 Plackett-Luce 模型指出：完整排序并非独立 pairwise 比较的简单集合，为排序组后训练提供了光谱几何依据；arXiv:2611.38066（TextCanvasBench）则把文生图评测推向长文本、多区域复杂场景（科学图表、演示幻灯片）。行业重心正从"更大模型"转向"更细监督、更严评测"。</div>
   <div class="en">
     <div class="en-title">English</div>
-    Trend 1: Trustworthy monitoring and observability for AI agents is taking shape. The paper "Monitoring Untrusted Cyber-Offense Agents" evaluates chain-of-thought trusted monitoring on real-vulnerability reproduction (300 CyberGym episodes), exposing limits of pure CoT monitoring. StateForge complements this by synthesizing verifiable long-horizon tool-use data via state changes. On the industry side, PostHog bundles AI observability with session replay and error tracking, letting developers diagnose agent behavior. Safety monitoring, verifiable data, and observability are becoming the standard agent infrastructure stack.<br><br>Trend 2: Workflow platforms are going AI-native. n8n keeps trending with fair-code, native AI capabilities, and 400+ integrations, while Airflow remains evergreen — proving that enterprises want a hybrid paradigm of visual orchestration, custom code, and AI nodes.
+    Trend 1: The agent engineering stack is taking full shape. PostHog positions itself as the platform for "self-driving products": AI observability, session replay, error tracking and experiments capture the context agents need to diagnose issues and ship fixes, steerable from Slack, desktop, or MCP. n8n embeds AI natively into visual workflow automation with 400+ integrations. On the training side, StateForge synthesizes verifiable long-horizon data for tool-using agents; on the safety side, arXiv:2611.38092 ports trusted monitoring to real-vulnerability reproduction on CyberGym (300 episodes), empirically testing the live disagreement over chain-of-thought monitoring. Observability, orchestration, data, and safety are maturing together — agents are moving from demos to production.<br><br>Trend 2: Supervision and evaluation are getting finer-grained. "Beyond Group Size" uses the Plackett-Luce model to show that a complete ranking is not merely independent pairwise comparisons, grounding ranked-group post-training in spectral geometry. TextCanvasBench pushes T2I evaluation toward long, multi-region, complex text (scientific figures, slides). The field is shifting from bigger models to finer supervision and stricter benchmarks.
   </div>
 </div>
 
 <div class="card">
   <h2>💡 实践启发</h2>
-  <div>- 用 PostHog 自建 AI 应用可观测性：开源可自托管，快速定位 Agent 异常行为<br>- 用 n8n 搭建 AI 工作流原型：可视化+代码混合，低成本验证自动化场景<br>- 参考 StateForge 思路构建内部 Agent 评测集：状态变更合成数据可验证、可复现<br>- 用 Polars 替换 pandas 处理日报数据：Rust 引擎带来数倍性能提升<br>- 跟踪 TextCanvasBench 为 T2I 模型选型：评估长文本/复杂版面生成能力，服务设计类应用</div>
+  <div>1. 用 n8n 重排 AI 日报流水线——可视化编排替代手写爬虫，维护成本更低<br>2. 给内部 AI 应用接入 PostHog——AI observability 追踪 agent 行为，快速定位失败案例<br>3. 借鉴 StateForge 合成 agent 训练数据——状态变化驱动，生成可验证长程任务<br>4. 用 TextCanvasBench 评测文生图模型——检验海报/PPT 等长文本渲染真实能力<br>5. 参考 CyberGym 控制评估为 agent 加护栏——CoT 监控的实证方法可直接复用</div>
   <div class="en">
     <div class="en-title">English</div>
-    - Self-host PostHog for AI observability: open-source, quick to pinpoint agent misbehavior<br>- Prototype AI workflows with n8n: visual + code hybrid, low-cost automation validation<br>- Build internal agent eval sets inspired by StateForge: verifiable state-change synthetic data<br>- Replace pandas with Polars for data pipelines: Rust engine delivers multi-x speedups<br>- Track TextCanvasBench for T2I model selection: benchmark long-text and complex-layout generation for design use cases
+    1. Rebuild the daily AI briefing pipeline with n8n — visual orchestration beats hand-written scrapers on maintenance cost<br>2. Add PostHog AI observability to internal AI apps — trace agent behavior and pinpoint failures fast<br>3. Synthesize agent training data à la StateForge — state-change-driven, verifiable long-horizon tasks<br>4. Evaluate T2I models with TextCanvasBench — test real long-text rendering for posters and slides<br>5. Borrow CyberGym's control evaluation for agent guardrails — a proven CoT monitoring methodology
   </div>
 </div>
 
