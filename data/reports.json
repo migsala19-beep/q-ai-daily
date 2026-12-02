@@ -530,5 +530,9 @@
   {
     "date": "2026-12-01",
     "summary": "### 执行摘要\n中文：\n- Agentic AI 安全与观测成新基建\n- 工作流平台全面原生集成 AI\n- 持久世界模型走向可玩社会\n- 自托管开源方案持续升温\n- 高性能 Rust 数据栈受追捧\n\nEnglish:\n- Agentic AI shifts to production: observability (PostHog) and orchestration (n8n) become "
+  },
+  {
+    "date": "2026-12-02",
+    "summary": "### 执行摘要\n中文：\n- AI Agent 可信监控成研究热点\n- PostHog 主打 AI 可观测性平台\n- n8n 原生 AI 能力持续霸榜\n- 长文本图像生成迎来新基准\n- Rust 数据引擎 Polars 持续走热\n\nEnglish:\n- Trustworthy AI agent monitoring emerges as a research hotspot\n- PostHog b"
   }
 ]

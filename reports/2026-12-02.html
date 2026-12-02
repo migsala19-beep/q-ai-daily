@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 | 2026-12-02</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:800px;margin:0 auto;padding:20px;background:#0a0a12;color:#e8e8e8;line-height:1.7}
+h1{color:#00d4aa;border-bottom:2px solid #00d4aa;padding-bottom:10px}
+h2{color:#00d4aa;margin-top:32px;font-size:1.3em}
+h3{color:#888;margin-top:24px;font-size:1em;border-bottom:1px solid #333;padding-bottom:6px}
+.card{background:#12121e;border-radius:14px;padding:20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,212,170,0.08)}
+a{color:#4ecdc4;text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:20px;list-style:none}
+li{margin:8px 0}
+li::before{content:"•";color:#00d4aa;margin-right:8px}
+.back{display:inline-block;margin-bottom:20px;color:#888}
+.tag{display:inline-block;background:#00d4aa20;color:#00d4aa;padding:2px 10px;border-radius:20px;font-size:12px;margin-right:6px}
+.empty{color:#666;font-style:italic}
+.en{color:#999;font-size:14px;margin-top:10px;padding:10px 0;border-top:1px dashed #333}
+.en-title{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.source-count{display:inline-block;background:#1a1a2e;color:#888;padding:2px 8px;border-radius:12px;font-size:12px;margin-left:8px}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← 返回首页</a>
+<h1>🔔 AI 日报 — 2026-12-02</h1>
+<div style="margin-bottom:20px">
+  <span class="tag">中英对照</span>
+  <span class="tag">执行摘要</span>
+  <span class="tag">深度研究</span>
+  <span class="tag">实践启发</span>
+</div>
+
+<div class="card">
+  <h2>📊 执行摘要</h2>
+  <div>- AI Agent 可信监控成研究热点<br>- PostHog 主打 AI 可观测性平台<br>- n8n 原生 AI 能力持续霸榜<br>- 长文本图像生成迎来新基准<br>- Rust 数据引擎 Polars 持续走热</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - Trustworthy AI agent monitoring emerges as a research hotspot<br>- PostHog bets on AI observability for self-driving products<br>- n8n's native AI capabilities keep dominating GitHub<br>- TextCanvasBench sets a new bar for long-text image generation<br>- Rust-based data engine Polars keeps gaining traction
+  </div>
+</div>
+
+<div class="card">
+  <h2>🔬 深度研究报告</h2>
+  <div>趋势一：AI Agent 的可信监控与可观测性体系正在成型。随着 Agent 进入生产环境，"如何监控不可信模型"成为显学。arXiv 论文《Monitoring Untrusted Cyber-Offense Agents》在真实漏洞复现任务（CyberGym 300  episodes）上评估了基于思维链的 trusted monitoring，揭示了纯 CoT 监控的局限；StateForge 则通过状态变更合成可验证的长周期工具调用数据，为 Agent 评测提供了新范式。产业侧，PostHog 将 AI observability 与 session replay、error tracking 打包，让开发者能诊断 Agent 行为并"自驱动"修复。安全监控、可验证数据、可观测性三件套正成为 Agent 基础设施标配。<br><br>趋势二：工作流平台的 AI 原生化。n8n 以"fair-code + 原生 AI + 400+ 集成"持续霸榜，Airflow 依旧长青，说明企业真正需要的是"可视化编排 + 自定义代码 + AI 节点"的混合范式，AI 节点与传统调度系统的融合值得持续关注。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    Trend 1: Trustworthy monitoring and observability for AI agents is taking shape. The paper "Monitoring Untrusted Cyber-Offense Agents" evaluates chain-of-thought trusted monitoring on real-vulnerability reproduction (300 CyberGym episodes), exposing limits of pure CoT monitoring. StateForge complements this by synthesizing verifiable long-horizon tool-use data via state changes. On the industry side, PostHog bundles AI observability with session replay and error tracking, letting developers diagnose agent behavior. Safety monitoring, verifiable data, and observability are becoming the standard agent infrastructure stack.<br><br>Trend 2: Workflow platforms are going AI-native. n8n keeps trending with fair-code, native AI capabilities, and 400+ integrations, while Airflow remains evergreen — proving that enterprises want a hybrid paradigm of visual orchestration, custom code, and AI nodes.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💡 实践启发</h2>
+  <div>- 用 PostHog 自建 AI 应用可观测性：开源可自托管，快速定位 Agent 异常行为<br>- 用 n8n 搭建 AI 工作流原型：可视化+代码混合，低成本验证自动化场景<br>- 参考 StateForge 思路构建内部 Agent 评测集：状态变更合成数据可验证、可复现<br>- 用 Polars 替换 pandas 处理日报数据：Rust 引擎带来数倍性能提升<br>- 跟踪 TextCanvasBench 为 T2I 模型选型：评估长文本/复杂版面生成能力，服务设计类应用</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - Self-host PostHog for AI observability: open-source, quick to pinpoint agent misbehavior<br>- Prototype AI workflows with n8n: visual + code hybrid, low-cost automation validation<br>- Build internal agent eval sets inspired by StateForge: verifiable state-change synthetic data<br>- Replace pandas with Polars for data pipelines: Rust engine delivers multi-x speedups<br>- Track TextCanvasBench for T2I model selection: benchmark long-text and complex-layout generation for design use cases
+  </div>
+</div>
+
+<div class="card">
+  <h2>💬 原始资讯</h2>
+
+  <h3>GitHub Trending <span class="source-count">8 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://github.com/apache/airflow" target="_blank" style="font-weight:600">apache/airflow</a>
+            <span style="color:#888;font-size:13px"> — Apache Airflow - A platform to programmatically author, schedule, and monitor workflows</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/sveltejs/svelte" target="_blank" style="font-weight:600">sveltejs/svelte</a>
+            <span style="color:#888;font-size:13px"> — web development for the rest of us</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/pola-rs/polars" target="_blank" style="font-weight:600">pola-rs/polars</a>
+            <span style="color:#888;font-size:13px"> — Extremely fast Query Engine for DataFrames, written in Rust</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/nats-io/nats-server" target="_blank" style="font-weight:600">nats-io/nats-server</a>
+            <span style="color:#888;font-size:13px"> — High-Performance server for NATS.io, the cloud and edge native messaging system.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/OWASP/wstg" target="_blank" style="font-weight:600">OWASP/wstg</a>
+            <span style="color:#888;font-size:13px"> — The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/PostHog/posthog" target="_blank" style="font-weight:600">PostHog/posthog</a>
+            <span style="color:#888;font-size:13px"> — 🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/n8n-io/n8n" target="_blank" style="font-weight:600">n8n-io/n8n</a>
+            <span style="color:#888;font-size:13px"> — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/rustdesk/rustdesk" target="_blank" style="font-weight:600">rustdesk/rustdesk</a>
+            <span style="color:#888;font-size:13px"> — An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</span>
+        </li></ul>
+
+  <h3>arXiv 论文 <span class="source-count">6 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2611.38066" target="_blank" style="font-weight:600">TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2611.38066v1 Announce Type: new 
+Recent open- and closed-source text-to-image (T2I) models can generate text-rich images, including scientific figures and presentation slides, yet existing bench</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2611.38092" target="_blank" style="font-weight:600">Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2611.38092v1 Announce Type: new 
+Chain-of-thought (CoT) monitoring of AI agents is the subject of a live disagreement, established almost entirely in code-sabotage and software-engineering setti</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2611.38105" target="_blank" style="font-weight:600">Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2611.38105v1 Announce Type: new 
+LLM post-training increasingly uses ranked groups of candidate responses rather than isolated pairwise choices. But a complete ranking is not simply a collection</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2611.38107" target="_blank" style="font-weight:600">Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2611.38107v1 Announce Type: new 
+Foundation models for 3D molecular generation, property prediction, and interatomic potentials have matured rapidly as standalone artifacts. Yet translating them</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2611.38108" target="_blank" style="font-weight:600">StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2611.38108v1 Announce Type: new 
+Synthesizing long-horizon training data for tool-using agents requires reachable goals and verifiable outcomes. Successful tool calls do not guarantee task compl</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2611.38183" target="_blank" style="font-weight:600">Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2611.38183v1 Announce Type: new 
+Agentic Text-to-SQL systems often decompose complex questions into intermediate sub-questions before SQL generation. However, the independent contribution of dec</span>
+        </li></ul>
+
+  <h3>HuggingFace Papers <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>大厂博客 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+</div>
+
+<footer style="text-align:center;color:#555;margin-top:40px">
+  生成于 2026-12-02 08:01 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+</footer>
+</body>
+</html>
