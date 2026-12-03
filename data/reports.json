@@ -537,6 +537,6 @@
   },
   {
     "date": "2026-12-03",
-    "summary": "Thinking/思考过程：\n今日数据源呈现明显的结构性分布：GitHub Trending 以基础设施和工具类项目为主，其中 PostHog 和 n8n 明确将 AI 能力作为核心卖点；arXiv 论文则高度聚焦 LLM Agent 的自我进化机制（技能选择、关系记忆、推测解码优化）。HuggingFace 和 大厂博客今日无数据，需如实反映。我将从「Agent 自我进化」和「AI 原生基础设施"
+    "summary": "### 执行摘要\n中文：\n1. AI Agent记忆与技能选择成研究热点\n2. 工作流自动化平台深度集成AI能力\n3. AI可观测性工具需求快速增长\n4. 高性能数据基础设施持续受关注\n5. 具身智能体行为决策机制获突破\n\nEnglish:\n1. AI agent memory and skill selection emerge as research hotspots\n2. Workflow "
   }
 ]
