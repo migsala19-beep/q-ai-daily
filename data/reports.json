@@ -541,6 +541,6 @@
   },
   {
     "date": "2026-12-04",
-    "summary": "### 执行摘要\n\n中文：\n- PostHog 提出「自动驾驶产品」，AI 可观测性成新基建\n- n8n 推动 AI 工作流民主化，400+ 集成降门槛\n- 数学评测信任危机：答对答案 ≠ 推理有效\n- LLM 展现健康数据「盲估」能力，突破已发表局限\n- Polars/Airflow 持续夯实 AI 高性能数据底座\n\nEnglish:\n- PostHog champions \"self-driv"
+    "summary": "### 执行摘要\n中文：\n- LLM 评估体系遭集中反思，\"只看答案\"被批测错对象\n- 四篇 arXiv 论文扎堆聚焦 AI 可信度：验证、校准、检测\n- PostHog 转型\"自驱产品\"平台，AI 可观测性成核心卖点\n- n8n 原生 AI 工作流持续走热，Agent 落地工具链成熟\n- 高性能基础设施（Polars、NATS）稳居开源热榜\n\nEnglish:\n- LLM evaluation "
   }
 ]

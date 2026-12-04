@@ -35,28 +35,28 @@ li::before{content:"•";color:#00d4aa;margin-right:8px}
 
 <div class="card">
   <h2>📊 执行摘要</h2>
-  <div>- PostHog 提出「自动驾驶产品」，AI 可观测性成新基建<br>- n8n 推动 AI 工作流民主化，400+ 集成降门槛<br>- 数学评测信任危机：答对答案 ≠ 推理有效<br>- LLM 展现健康数据「盲估」能力，突破已发表局限<br>- Polars/Airflow 持续夯实 AI 高性能数据底座</div>
+  <div>- LLM 评估体系遭集中反思，"只看答案"被批测错对象<br>- 四篇 arXiv 论文扎堆聚焦 AI 可信度：验证、校准、检测<br>- PostHog 转型"自驱产品"平台，AI 可观测性成核心卖点<br>- n8n 原生 AI 工作流持续走热，Agent 落地工具链成熟<br>- 高性能基础设施（Polars、NATS）稳居开源热榜</div>
   <div class="en">
     <div class="en-title">English</div>
-    - PostHog champions "self-driving products," making AI observability core infrastructure<br>- n8n democratizes AI workflow automation with 400+ native integrations<br>- Trust crisis in math evaluation: correct answers ≠ valid reasoning<br>- LLMs show "blind estimation" ability for unpublished health data<br>- Polars and Airflow keep strengthening the high-performance AI data foundation
+    - LLM evaluation under fire: answer-only scoring criticized as measuring the wrong construct<br>- Four arXiv papers converge on AI trustworthiness: verification, calibration, detection<br>- PostHog pivots to "self-driving products" with AI observability and MCP as core<br>- n8n's native-AI workflow automation gains momentum for agent deployment<br>- High-performance infra (Polars, NATS) keeps trending on GitHub
   </div>
 </div>
 
 <div class="card">
   <h2>🔬 深度研究报告</h2>
-  <div>趋势一：AI 应用正从「辅助工具」进化为「自动驾驶系统」。GitHub 今日热榜中，PostHog 明确提出 self-driving products 理念——通过 AI observability、session replay、error tracking 捕获 Agent 所需的全部上下文，让产品能自动诊断问题、发现机会并交付修复。这与 n8n 的「可视化搭建 + 自定义代码」AI 工作流平台形成呼应：当底层设施（Polars 的 Rust 级查询性能、Airflow 的编排能力、NATS 的消息骨干）足够成熟，AI Agent 便能真正接管产品运营闭环，开发者角色从「操作者」转向「监督者」。<br><br>趋势二：LLM 评测与可信 AI 研究出现范式转移。今日 arXiv 多篇论文聚焦同一痛点——结果正确不代表过程可信。《Answer-Only Accuracy Measures the Wrong Construct》提出反猜测验证协议，指出奥赛级题目中模型可能蒙对答案却没有有效推导；关于 Lean 4 的研究则揭示当证明助手接口显示错误结果时模型的决策困境。同时《Language models as blind estimators of real-world health data》测试 LLM 估计「无人发表过的数字」的能力，直指 AI 在真实世界决策中的可信度边界。行业评测标准正从「结果正确」转向「过程可信」。</div>
+  <div>趋势一：LLM 可信度与评估方法论成为研究热点。今日 arXiv 出现罕见的"扎堆"现象：《Answer-Only Accuracy Measures the Wrong Construct》直指当前数学评测只比对最终答案会"奖励蒙对"，提出反猜测的验证缺口协议；《Language Models Under False Lean 4 Reports》发现当证明助手接口显示错误结果时，模型会被系统性误导，暴露工具链信任缺口；《Language models as blind estimators of health data》测试模型估计未发表真实数据的能力及"知道自己不知道"的校准水平；《Multimodal AI Detection In Two Words》则探索多模态内容的 AI 检测。共同点清晰：行业正从"能力竞赛"转向"可信竞赛"，评估、验证与校准正在成为新的基础设施。<br><br>趋势二：开发者工具全面 Agent 化。PostHog 将自己重新定位为"构建自驱产品的平台"，其 AI 可观测性、会话回放、特征旗标等工具专为"给 Agent 提供诊断上下文"而设计，并支持从 Slack、桌面端或 MCP 直接操控；n8n 则以原生 AI 能力加 400+ 集成，成为 Agent 工作流落地的事实标准。信号明确：SaaS 工具的价值正从"人用界面"转向"Agent 可编程的上下文与执行层"。</div>
   <div class="en">
     <div class="en-title">English</div>
-    Trend 1: AI applications are evolving from assistive tools into "self-driving systems." PostHog, trending on GitHub today, explicitly champions self-driving products—combining AI observability, session replay, and error tracking to give agents the full context needed to diagnose issues, spot opportunities, and ship fixes autonomously. This resonates with n8n's fair-code platform blending visual building with custom code across 400+ integrations. With mature infrastructure underneath (Polars' Rust-speed queries, Airflow's orchestration, NATS messaging), AI agents can genuinely close the product-operations loop, shifting developers from operators to supervisors.<br><br>Trend 2: LLM evaluation is undergoing a paradigm shift. Multiple arXiv papers today converge on one insight: correct results don't guarantee trustworthy processes. "Answer-Only Accuracy Measures the Wrong Construct" proposes an anti-guessing verification-gap protocol, showing olympiad-math models can guess right without valid derivation. A Lean 4 study reveals how models behave when a proof assistant's interface displays false reports. Meanwhile, "Language models as blind estimators of real-world health data" tests whether LLMs can estimate unpublished figures—probing AI's credibility boundary in real-world decisions. The industry is clearly moving from "result-correct" to "process-trustworthy" evaluation.
+    Trend 1: LLM trustworthiness and evaluation methodology are emerging as a research hotspot. Four arXiv papers today converge on this theme: "Answer-Only Accuracy Measures the Wrong Construct" argues that answer-match scoring rewards lucky guesses on olympiad math and proposes an anti-guessing verification-gap protocol; "Language Models Under False Lean 4 Reports" shows models are systematically misled when proof-assistant interfaces display wrong results, exposing trust gaps in toolchains; the health-data estimation paper probes whether LLMs can estimate unpublished real-world figures and know what they don't know; and "Multimodal AI Detection In Two Words" tackles AI-content detection. Together they signal a shift from capability races to trust races — evaluation, verification, and calibration are becoming the new infrastructure.<br><br>Trend 2: Developer tools are going agent-native. PostHog repositioned itself as a platform for "self-driving products," with AI observability, session replay, and feature flags designed to feed agents diagnostic context, controllable from Slack, desktop, or MCP. Meanwhile n8n continues to dominate agent workflow automation with native AI and 400+ integrations. The signal: SaaS value is shifting from human-facing UIs to agent-programmable context and execution layers.
   </div>
 </div>
 
 <div class="card">
   <h2>💡 实践启发</h2>
-  <div>1. 为 AI 应用接入可观测性栈（如 PostHog），建立 Agent 行为审计能力，提前卡位「自动驾驶」时代<br>2. 用 n8n 搭建团队 AI 工作流，把日报、监控等重复任务自动化，释放人力做高价值判断<br>3. 评测内部 LLM 应用时引入过程验证指标，避免「答对但推理错」造成的虚假繁荣<br>4. 数据管道尝试用 Polars 替换 Pandas，Rust 级性能可直接降低 AI 训练与处理成本<br>5. 市场调研中让 LLM「先估后验」，利用其盲估能力快速建立数量级直觉，再用真实数据校准</div>
+  <div>1. 给推理类应用加"过程校验"：参考验证缺口协议，不只比对最终答案——避免上线一个靠"蒙对"得分的模型。<br>2. 用"抗误导测试"红队你的 Agent：故意注入错误的工具反馈（如假报错），检验它是否盲目采信。<br>3. 用 n8n 搭建个人 AI 流水线：如"RSS→LLM 摘要→定时推送"，低成本验证 Agent 工作流价值。<br>4. 为自有产品接入 AI 可观测性：参考 PostHog 思路记录 Agent 决策轨迹，排错与优化才有据可依。<br>5. 本地数据处理改用 Polars 替代 pandas：Rust 引擎提速明显，适合日报抓取等定时任务。</div>
   <div class="en">
     <div class="en-title">English</div>
-    1. Integrate an AI observability stack (e.g., PostHog) to audit agent behavior—secure an early position for the self-driving era.<br>2. Build AI workflows with n8n to automate recurring tasks like briefings and monitoring, freeing humans for higher-value judgment.<br>3. Add process-verification metrics when evaluating internal LLM apps to avoid the illusion of "correct answers, broken reasoning."<br>4. Swap Pandas for Polars in data pipelines—Rust-level speed directly cuts AI training and processing costs.<br>5. Let LLMs "estimate first, verify later" in market research: use blind estimation for quick order-of-magnitude intuition, then calibrate with real data.
+    1. Add process verification to reasoning apps: adopt verification-gap style checks beyond final answers — don't ship a model that scores by guessing.<br>2. Red-team your agents with misleading tool feedback: inject fake error reports to test whether they blindly trust tools.<br>3. Build a personal AI pipeline with n8n (e.g., RSS → LLM summary → scheduled push) to validate agent workflows at low cost.<br>4. Add AI observability to your product: follow PostHog's approach and log agent decision trails so debugging has evidence.<br>5. Swap pandas for Polars in local data jobs: the Rust engine delivers clear speedups for scheduled scraping/aggregation tasks.
   </div>
 </div>
 
@@ -125,7 +125,7 @@ Abliteration is a cheap and common way to remove refusal behavior from open-weig
 </div>
 
 <footer style="text-align:center;color:#555;margin-top:40px">
-  生成于 2026-12-04 08:00 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+  生成于 2026-12-04 08:01 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
 </footer>
 </body>
 </html>
