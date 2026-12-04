@@ -538,5 +538,9 @@
   {
     "date": "2026-12-03",
     "summary": "### 执行摘要\n中文：\n1. AI Agent记忆与技能选择成研究热点\n2. 工作流自动化平台深度集成AI能力\n3. AI可观测性工具需求快速增长\n4. 高性能数据基础设施持续受关注\n5. 具身智能体行为决策机制获突破\n\nEnglish:\n1. AI agent memory and skill selection emerge as research hotspots\n2. Workflow "
+  },
+  {
+    "date": "2026-12-04",
+    "summary": "### 执行摘要\n\n中文：\n- PostHog 提出「自动驾驶产品」，AI 可观测性成新基建\n- n8n 推动 AI 工作流民主化，400+ 集成降门槛\n- 数学评测信任危机：答对答案 ≠ 推理有效\n- LLM 展现健康数据「盲估」能力，突破已发表局限\n- Polars/Airflow 持续夯实 AI 高性能数据底座\n\nEnglish:\n- PostHog champions \"self-driv"
   }
 ]
