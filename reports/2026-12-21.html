@@ -35,28 +35,28 @@ li::before{content:"•";color:#00d4aa;margin-right:8px}
 
 <div class="card">
   <h2>📊 执行摘要</h2>
-  <div>- 今日工程信号强于学术信号<br>- AI数据平台加速适配智能体<br>- AI投研走向自动化闭环<br>- 一体化运行时提升迭代效率<br>- 自托管强化隐私与数据控制</div>
+  <div>- Agent 数据平台受到关注<br>- 量化研发走向自动闭环<br>- 自托管与本地优先受关注<br>- 一体化工具链加速交付</div>
   <div class="en">
     <div class="en-title">English</div>
-    - Engineering signals dominate today’s dataset.<br>- AI data platforms are becoming agent-ready.<br>- Automated quant research is gaining momentum.<br>- Integrated runtimes target faster iteration.<br>- Self-hosting reinforces privacy and data control.
+    - Agent-ready data platforms are gaining attention.<br>- Quant research is moving toward automated R&D loops.<br>- Self-hosted and local-first tools remain relevant.<br>- Integrated toolchains are streamlining software delivery.
   </div>
 </div>
 
 <div class="card">
   <h2>🔬 深度研究报告</h2>
-  <div>今日资讯以工程项目为主，但有两条值得跟踪的信号。第一，AI Agent 正深入专业研究与开发流程：OpenBB 明确定位为分析师、量化研究员和 AI agents 的开放数据平台，解决智能体获取可靠金融数据的入口问题；微软 Qlib 覆盖监督学习、市场动态建模与强化学习，并结合 RD-Agent 自动化研发。两者串联后，可形成“数据接入—实验设计—模型研究—结果验证”的闭环，但金融场景仍需严格控制回测偏差和人工复核。第二，工程效率与自主部署成为 AI 落地的底座。Bun 将运行时、打包、测试和包管理整合，适合评估能否缩短 AI 服务迭代链路；Immich 的高性能自托管则代表个人与小团队对数据所有权和隐私控制的持续需求。由于 arXiv、HuggingFace 与博客数据为空，以上属于工程侧观察，不能代表完整学术前沿。</div>
+  <div>1）Agent 的竞争正在下沉到数据与研究流程。OpenBB 将定位明确为面向分析师、量化人员与 AI agents 的开放数据平台，说明 Agent 落地的前提不是更强的对话，而是稳定、结构化、可授权的数据供给。microsoft/qlib 覆盖监督学习、市场动态建模和强化学习，并衔接 RD-Agent 自动化研发，进一步把“提出假设—实验—评估—投产”连成闭环。核心壁垒将是可复现、可审计的研究流水线。<br><br>2）自托管与一体化工具链构成 AI 应用底座。immich 以高性能自托管管理照片和视频，对应隐私与数据主权需求；bun 合并运行时、打包、测试与包管理，electron 降低跨平台桌面交付门槛，meshery、sniffnet 与 home-manager 分别补足云原生管理、流量观测和环境可复现。它们共同提示：AI 从 Demo 走向日常工具，必须同时压低部署、运行和维护成本。今日其余三类来源为空，以上判断仅基于 GitHub 工程信号。</div>
   <div class="en">
     <div class="en-title">English</div>
-    Although today’s dataset is dominated by engineering projects, two signals stand out. First, AI agents are moving into specialized research workflows. OpenBB explicitly positions its open data platform for analysts, quants, and AI agents, addressing a practical bottleneck: agents need reliable, programmable data rather than generic conversational interfaces. Microsoft Qlib covers supervised learning, market-dynamics modeling, and reinforcement learning, while its RD-Agent integration aims to automate parts of R&D. Together, they suggest a pipeline spanning data ingestion, experiment design, model research, and validation. Financial deployment would still require controls for backtest leakage, reproducibility, and human review.<br><br>Second, integrated tooling and self-hosting remain important adoption layers. Bun combines a JavaScript runtime, bundler, test runner, and package manager, making it worth benchmarking for AI application development. Immich’s high-performance self-hosted media management reflects continuing demand for private deployment and data ownership. Neither project is itself an AI breakthrough, but both can reduce friction around building and operating AI-enabled products. Because arXiv, Hugging Face, and vendor-blog inputs are empty, these conclusions should be treated as engineering signals, not a comprehensive view of academic progress.
+    1) Agent competition is moving down the stack, toward data and research workflows. OpenBB explicitly targets analysts, quants, and AI agents with an open data platform. Reliable agents need structured, permissioned, continuously available data rather than isolated prompts. Microsoft Qlib pushes the same idea from the research side. It spans supervised learning, market-dynamics modeling, and reinforcement learning, while integration with RD-Agent points toward automating hypothesis generation, experimentation, evaluation, and production. The differentiator becomes a reproducible, auditable pipeline, not a single impressive demo.<br><br>2) Self-hosting and integrated tooling are forming the delivery layer for AI applications. Immich addresses high-performance, self-hosted photo and video management, reflecting demand for privacy and data sovereignty. Bun consolidates runtime, bundling, testing, and package management; Electron simplifies cross-platform desktop delivery; Meshery, Sniffnet, and Home Manager add cloud-native management, traffic observability, and reproducible user environments. Together, these signals suggest that AI products succeed when deployment and maintenance are as frictionless as model access. Because the other sources contain no items today, these conclusions are based on GitHub engineering signals only.
   </div>
 </div>
 
 <div class="card">
   <h2>💡 实践启发</h2>
-  <div>- 搭建 OpenBB＋Qlib 投研 PoC：验证从数据接入到策略回测的闭环。<br>- 用 RD-Agent 跑限定范围的研究任务：保留人工审核，控制自动化风险。<br>- 对 Bun 与现有 Node.js 服务做同基准测试：用实测结果决定是否迁移。<br>- 用 Immich 试点非敏感媒体自托管：验证性能、备份与权限管理流程。<br>- 为 arXiv、HuggingFace 和博客抓取增加健康检查：避免空数据误导趋势判断。</div>
+  <div>- 搭建 Agent 数据层：参考 OpenBB 固定核心指标与来源，先统一口径再扩展自动化。<br>- 给研究 Agent 加检查点：分开保存假设、代码、评估与结论，避免只生成“看似合理”的文本。<br>- 用 Bun + Electron 做本地摘要工具：把网页或 PDF 流程打包成桌面应用，缩短从脚本到产品的路径。<br>- 敏感素材采用本地优先：参考 immich 自托管后再接入检索或视觉模型，减少隐私数据外发。<br>- 固化实验环境：用 Nix/Home Manager 或容器锁定依赖，让 Agent 结果可复现、可回滚。</div>
   <div class="en">
     <div class="en-title">English</div>
-    - Build a small OpenBB + Qlib investment-research PoC to validate the data-to-backtest workflow.<br>- Run RD-Agent on bounded tasks with human approval to contain automation risk.<br>- Benchmark Bun against current Node.js services before deciding whether to migrate.<br>- Pilot Immich with non-sensitive media to test performance, backups, and access controls.<br>- Add health checks for arXiv, Hugging Face, and blog ingestion so empty feeds do not distort trend analysis.
+    - Build an Agent data layer: follow OpenBB’s approach by fixing core metrics and sources before expanding automation.<br>- Add checkpoints to research agents: store hypotheses, code, evaluations, and conclusions separately to prevent plausible but unverifiable output.<br>- Prototype a local summarizer with Bun and Electron: package a web or PDF workflow as a desktop app to shorten the path from script to product.<br>- Keep sensitive material local-first: use self-hosted storage inspired by Immich before connecting retrieval or vision models.<br>- Pin experimental environments: use Nix/Home Manager or containers so agent results remain reproducible and reversible.
   </div>
 </div>
 
