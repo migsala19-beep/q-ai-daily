@@ -542,5 +542,9 @@
   {
     "date": "2026-12-04",
     "summary": "### 执行摘要\n中文：\n- LLM 评估体系遭集中反思，\"只看答案\"被批测错对象\n- 四篇 arXiv 论文扎堆聚焦 AI 可信度：验证、校准、检测\n- PostHog 转型\"自驱产品\"平台，AI 可观测性成核心卖点\n- n8n 原生 AI 工作流持续走热，Agent 落地工具链成熟\n- 高性能基础设施（Polars、NATS）稳居开源热榜\n\nEnglish:\n- LLM evaluation "
+  },
+  {
+    "date": "2026-12-21",
+    "summary": "### 执行摘要\n中文：\n- 今日工程信号强于学术信号\n- AI数据平台加速适配智能体\n- AI投研走向自动化闭环\n- 一体化运行时提升迭代效率\n- 自托管强化隐私与数据控制\n\nEnglish:\n- Engineering signals dominate today’s dataset.\n- AI data platforms are becoming agent-ready.\n- Automa"
   }
 ]
