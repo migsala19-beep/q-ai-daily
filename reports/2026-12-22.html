@@ -35,28 +35,28 @@ li::before{content:"•";color:#00d4aa;margin-right:8px}
 
 <div class="card">
   <h2>📊 执行摘要</h2>
-  <div>- NVIDIA 发布 NOCA 安全计算机操作智能体<br>- LLM 自我认知研究揭示规模与家族效应<br>- AI 模拟用户研究：行为数据推断人格画像<br>- 生成式推荐范式挑战传统语言模型路线<br>- InvokeAI 再登 Trending，创意生成持续火热</div>
+  <div>- 计算机使用智能体安全受关注<br>- 用户模拟转向行为诱导人格<br>- LLM自我认知呈规模/家族差异<br>- 生成式推荐边界被重新审视<br>- AI创作引擎持续工程化落地</div>
   <div class="en">
     <div class="en-title">English</div>
-    - NVIDIA unveils NOCA, a secure computer-use agent<br>- LLM self-knowledge research reveals scaling vs. family effects<br>- Persona induction from behavior enables user simulation<br>- Generative recommendation challenges traditional LM approaches<br>- InvokeAI hits Trending again as creative generation stays hot
+    - Secure computer-use agents draw focus.<br>- User simulation shifts to behavior-induced personas.<br>- LLM self-knowledge shows scale and family effects.<br>- Generative recommendation limits are reexamined.<br>- AI creative engines keep industrializing.
   </div>
 </div>
 
 <div class="card">
   <h2>🔬 深度研究报告</h2>
-  <div>今日两条主线值得重点关注。其一是「计算机操作智能体（Computer-Use Agent）」走向安全化与规模化。NVIDIA-Labs 发布的 NOCA 论文指出，这类智能体以用户权限操作图形界面、浏览器和 Shell，能完成任何应用 API 都无法暴露的工作流，但同时也面临「读取了任何人写入的内容」的安全风险。NOCA 的方案是在安全与可扩展性上做系统性设计，标志着该方向从「能不能用」进入「敢不敢用」的工程化阶段，与企业级 Agent 落地直接相关。其二是「LLM 自我建模」的实证研究。今日 arXiv 论文对 60 个模型、20 个模型家族统一测试，发现部分自我认知指标随规模显著变化，另一些则主要取决于模型家族——这对评估 AI 的「自我意识」类 benchmark 是重要校准，提醒研究者和从业者在解读模型自我报告时需区分规模效应与训练数据带来的家族偏差。结合 GitHub 端 InvokeAI 持续走热，可见「安全 Agent + 可控生成」正成为消费级与产业级的共同需求。</div>
+  <div>今日主线之一是“能操作电脑的 AI 智能体”正在从演示走向安全、可扩展的企业级能力。NVIDIA-Labs 的 NOCA 论文把 computer-use agent 定位为通过图形界面、浏览器和 shell 完成无 API 工作流的系统，但核心挑战在于：它既代表用户行使权限，又会读取外部不可信内容，因此必须把授权、隔离、审计和最小权限放在模型能力之前。这与 GitHub Trending 中 InvokeAI、ServerBox 等项目的共同点一致：AI 能力正被封装成可运维、可部署、可监控的产品化界面，而不是单次脚本。第二个方向是“更可信的用户/自我建模”。arXiv 关于 persona induction 的论文指出，仅靠简短 persona 文本可能拟合历史却预测不好新场景；另一篇 LLM 自知识/自倾向研究则显示，不同指标对模型规模和模型家族的敏感度不同。启示是：评估 AI 不能只看单一 benchmark，应区分“像用户”“是用户”“知道自己是谁”三类能力。</div>
   <div class="en">
     <div class="en-title">English</div>
-    Two threads stand out today. First, computer-use agents are maturing toward security and scale. NVIDIA-Labs' NOCA paper highlights that such agents operate GUIs, browsers, and shells with user authority, unlocking workflows no app API exposes — but they also ingest content written by anyone, creating real security risks. NOCA's systematic design for secure, scalable operation signals the field shifting from "does it work" to "can enterprises trust it." Second, empirical work on LLM self-modeling tested 60 models across 20 families and found some self-knowledge metrics scale strongly with size while others depend mainly on model family — an important calibration for "AI self-awareness" benchmarks, warning practitioners to separate scaling effects from family-specific training biases. Meanwhile, InvokeAI's continued presence on GitHub Trending confirms that safe agents plus controllable generation are converging demands from both consumer and enterprise markets.
+    A key trend is the industrialization of computer-use agents. NVIDIA-Labs’ NOCA frames agents that operate GUIs, browsers, and shells as a way to complete workflows no API exposes, but the hard problem is governance: the agent acts with user authority while ingesting potentially untrusted content, so authorization, isolation, auditing, and least privilege must precede raw capability. This aligns with trending projects such as InvokeAI and ServerBox: AI is being packaged into deployable, monitorable product surfaces rather than one-off scripts. A second trend is more credible modeling of users and selves. The persona-induction paper warns that short personas may fit behavioral history yet fail to predict new contexts, while the LLM self-knowledge study shows some metrics scale with size while others depend more on model family. The practical lesson is to separate “acts like a user,” “is faithful to a user,” and “knows what it is.”
   </div>
 </div>
 
 <div class="card">
   <h2>💡 实践启发</h2>
-  <div>1. 关注 NOCA 的开源进展，企业若部署 RPA/Agent 可借鉴其权限隔离与审计设计，避免智能体越权操作。<br>2. 做 LLM 评测的同学应区分「规模效应」与「家族效应」，复用今日论文的 60 模型统一协议，避免被单家族结论误导。<br>3. 产品团队可研究「行为推断人格画像」方法，用少量行为日志构建测试用户模拟器，降低用户研究成本。<br>4. 图像/视频创作从业者值得试用 InvokeAI，其商用授权体系比多数开源生成工具更适合专业工作流。<br>5. 自托管场景可评估 immich + ServerBox 组合，低成本搭建私有媒体库与服务器监控，减少对云服务依赖。</div>
+  <div>- 为自动化 agent 加审批闸口：高危动作先人工确认，降低误操作风险。<br>- 用“新场景预测”评估用户画像：别只回放历史行为，要留出未来测试集。<br>- 把 LLM 自我报告当弱信号：结论需与行为日志、外部任务成绩交叉验证。<br>- 优先封装可观测 AI 产品：日志、权限、回滚比单点模型效果更影响上线。<br>- 跟踪生成式推荐边界：若非语言建模不可解释，先限定在可审计场景。</div>
   <div class="en">
     <div class="en-title">English</div>
-    1. Track NOCA's open-source release; enterprises deploying agents should adopt its permission-isolation and audit patterns to prevent overreach.<br>2. LLM evaluators should separate scaling from family effects using the paper's 60-model unified protocol instead of trusting single-family conclusions.<br>3. Product teams can explore behavior-based persona induction to build test-user simulators from small behavior logs, cutting user-research costs.<br>4. Creatives should trial InvokeAI — its commercial licensing fits professional workflows better than most open-source generation tools.<br>5. Self-hosters can evaluate the immich + ServerBox combo for a low-cost private media library and server monitoring stack, reducing cloud dependence.
+    - Add approval gates for automation agents: confirm high-risk actions before execution.<br>- Evaluate personas by future-scenario prediction, not only historical replay.<br>- Treat LLM self-reports as weak signals; triangulate with logs and task scores.<br>- Build observable AI products first: logging, permissions, and rollback beat demo accuracy.<br>- Scope generative recommendation to auditable domains when reasoning is opaque.
   </div>
 </div>
 
