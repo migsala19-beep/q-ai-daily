@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 | 2026-12-22</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:800px;margin:0 auto;padding:20px;background:#0a0a12;color:#e8e8e8;line-height:1.7}
+h1{color:#00d4aa;border-bottom:2px solid #00d4aa;padding-bottom:10px}
+h2{color:#00d4aa;margin-top:32px;font-size:1.3em}
+h3{color:#888;margin-top:24px;font-size:1em;border-bottom:1px solid #333;padding-bottom:6px}
+.card{background:#12121e;border-radius:14px;padding:20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,212,170,0.08)}
+a{color:#4ecdc4;text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:20px;list-style:none}
+li{margin:8px 0}
+li::before{content:"•";color:#00d4aa;margin-right:8px}
+.back{display:inline-block;margin-bottom:20px;color:#888}
+.tag{display:inline-block;background:#00d4aa20;color:#00d4aa;padding:2px 10px;border-radius:20px;font-size:12px;margin-right:6px}
+.empty{color:#666;font-style:italic}
+.en{color:#999;font-size:14px;margin-top:10px;padding:10px 0;border-top:1px dashed #333}
+.en-title{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.source-count{display:inline-block;background:#1a1a2e;color:#888;padding:2px 8px;border-radius:12px;font-size:12px;margin-left:8px}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← 返回首页</a>
+<h1>🔔 AI 日报 — 2026-12-22</h1>
+<div style="margin-bottom:20px">
+  <span class="tag">中英对照</span>
+  <span class="tag">执行摘要</span>
+  <span class="tag">深度研究</span>
+  <span class="tag">实践启发</span>
+</div>
+
+<div class="card">
+  <h2>📊 执行摘要</h2>
+  <div>- NVIDIA 发布 NOCA 安全计算机操作智能体<br>- LLM 自我认知研究揭示规模与家族效应<br>- AI 模拟用户研究：行为数据推断人格画像<br>- 生成式推荐范式挑战传统语言模型路线<br>- InvokeAI 再登 Trending，创意生成持续火热</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - NVIDIA unveils NOCA, a secure computer-use agent<br>- LLM self-knowledge research reveals scaling vs. family effects<br>- Persona induction from behavior enables user simulation<br>- Generative recommendation challenges traditional LM approaches<br>- InvokeAI hits Trending again as creative generation stays hot
+  </div>
+</div>
+
+<div class="card">
+  <h2>🔬 深度研究报告</h2>
+  <div>今日两条主线值得重点关注。其一是「计算机操作智能体（Computer-Use Agent）」走向安全化与规模化。NVIDIA-Labs 发布的 NOCA 论文指出，这类智能体以用户权限操作图形界面、浏览器和 Shell，能完成任何应用 API 都无法暴露的工作流，但同时也面临「读取了任何人写入的内容」的安全风险。NOCA 的方案是在安全与可扩展性上做系统性设计，标志着该方向从「能不能用」进入「敢不敢用」的工程化阶段，与企业级 Agent 落地直接相关。其二是「LLM 自我建模」的实证研究。今日 arXiv 论文对 60 个模型、20 个模型家族统一测试，发现部分自我认知指标随规模显著变化，另一些则主要取决于模型家族——这对评估 AI 的「自我意识」类 benchmark 是重要校准，提醒研究者和从业者在解读模型自我报告时需区分规模效应与训练数据带来的家族偏差。结合 GitHub 端 InvokeAI 持续走热，可见「安全 Agent + 可控生成」正成为消费级与产业级的共同需求。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    Two threads stand out today. First, computer-use agents are maturing toward security and scale. NVIDIA-Labs' NOCA paper highlights that such agents operate GUIs, browsers, and shells with user authority, unlocking workflows no app API exposes — but they also ingest content written by anyone, creating real security risks. NOCA's systematic design for secure, scalable operation signals the field shifting from "does it work" to "can enterprises trust it." Second, empirical work on LLM self-modeling tested 60 models across 20 families and found some self-knowledge metrics scale strongly with size while others depend mainly on model family — an important calibration for "AI self-awareness" benchmarks, warning practitioners to separate scaling effects from family-specific training biases. Meanwhile, InvokeAI's continued presence on GitHub Trending confirms that safe agents plus controllable generation are converging demands from both consumer and enterprise markets.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💡 实践启发</h2>
+  <div>1. 关注 NOCA 的开源进展，企业若部署 RPA/Agent 可借鉴其权限隔离与审计设计，避免智能体越权操作。<br>2. 做 LLM 评测的同学应区分「规模效应」与「家族效应」，复用今日论文的 60 模型统一协议，避免被单家族结论误导。<br>3. 产品团队可研究「行为推断人格画像」方法，用少量行为日志构建测试用户模拟器，降低用户研究成本。<br>4. 图像/视频创作从业者值得试用 InvokeAI，其商用授权体系比多数开源生成工具更适合专业工作流。<br>5. 自托管场景可评估 immich + ServerBox 组合，低成本搭建私有媒体库与服务器监控，减少对云服务依赖。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    1. Track NOCA's open-source release; enterprises deploying agents should adopt its permission-isolation and audit patterns to prevent overreach.<br>2. LLM evaluators should separate scaling from family effects using the paper's 60-model unified protocol instead of trusting single-family conclusions.<br>3. Product teams can explore behavior-based persona induction to build test-user simulators from small behavior logs, cutting user-research costs.<br>4. Creatives should trial InvokeAI — its commercial licensing fits professional workflows better than most open-source generation tools.<br>5. Self-hosters can evaluate the immich + ServerBox combo for a low-cost private media library and server monitoring stack, reducing cloud dependence.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💬 原始资讯</h2>
+
+  <h3>GitHub Trending <span class="source-count">8 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://github.com/immich-app/immich" target="_blank" style="font-weight:600">immich-app/immich</a>
+            <span style="color:#888;font-size:13px"> — High performance self-hosted photo and video management solution.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/meshery/meshery" target="_blank" style="font-weight:600">meshery/meshery</a>
+            <span style="color:#888;font-size:13px"> — Meshery, the cloud native manager</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/jrouwe/JoltPhysics" target="_blank" style="font-weight:600">jrouwe/JoltPhysics</a>
+            <span style="color:#888;font-size:13px"> — A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/NixOS/nixpkgs" target="_blank" style="font-weight:600">NixOS/nixpkgs</a>
+            <span style="color:#888;font-size:13px"> — Nix Packages collection & NixOS</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/tokio-rs/tokio" target="_blank" style="font-weight:600">tokio-rs/tokio</a>
+            <span style="color:#888;font-size:13px"> — A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/invoke-ai/InvokeAI" target="_blank" style="font-weight:600">invoke-ai/InvokeAI</a>
+            <span style="color:#888;font-size:13px"> — Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/lollipopkit/ServerBox" target="_blank" style="font-weight:600">lollipopkit/ServerBox</a>
+            <span style="color:#888;font-size:13px"> — ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/oven-sh/bun" target="_blank" style="font-weight:600">oven-sh/bun</a>
+            <span style="color:#888;font-size:13px"> — Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one</span>
+        </li></ul>
+
+  <h3>arXiv 论文 <span class="source-count">6 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.29581" target="_blank" style="font-weight:600">Consilient persona induction from observed behaviour for user simulation by language models</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.29581v1 Announce Type: new 
+Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced f</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.29645" target="_blank" style="font-weight:600">NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.29645v1 Announce Type: new 
+Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Su</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.29654" target="_blank" style="font-weight:600">Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.29654v1 Announce Type: new 
+Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems),</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.29685" target="_blank" style="font-weight:600">Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.29685v1 Announce Type: new 
+Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.29693" target="_blank" style="font-weight:600">Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.29693v1 Announce Type: new 
+Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, p</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.29697" target="_blank" style="font-weight:600">From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.29697v1 Announce Type: new 
+In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, howe</span>
+        </li></ul>
+
+  <h3>HuggingFace Papers <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>大厂博客 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+</div>
+
+<footer style="text-align:center;color:#555;margin-top:40px">
+  生成于 2026-12-22 08:00 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+</footer>
+</body>
+</html>
