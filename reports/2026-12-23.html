@@ -35,28 +35,28 @@ li::before{content:"•";color:#00d4aa;margin-right:8px}
 
 <div class="card">
   <h2>📊 执行摘要</h2>
-  <div>- AI评审仍需人类把关<br>- PPT生成评测受关注<br>- AI危害图谱数据集出现<br>- 材料科学仍抗AI自动化<br>- 数据与高性能底座活跃</div>
+  <div>- AI评估与治理成今日研究焦点<br>- 材料科学揭示AI能力边界<br>- AI生成PPT基准测试发布<br>- 高性能计算基建持续霸榜<br>- 自托管应用与数据工具受热捧</div>
   <div class="en">
     <div class="en-title">English</div>
-    - AI-assisted peer review still needs human judgment.<br>- Presentation-generation evaluation is gaining attention.<br>- A new AI-harms taxonomy and dataset emerged.<br>- Materials science resists full AI automation.<br>- Data and high-performance infrastructure remain hot.
+    - AI evaluation and governance dominate today's research<br>- Materials science exposes AI capability limits<br>- New benchmark for AI-generated presentations<br>- High-performance computing infra stays hot<br>- Self-hosted and data tooling gains traction
   </div>
 </div>
 
 <div class="card">
   <h2>🔬 深度研究报告</h2>
-  <div>今日 HuggingFace Papers 与大厂博客为空，信号主要来自 GitHub Trending 与 arXiv。第一条主线是“可验证产出与责任边界”：DeskEval-Slides 把 LLM 办公生成从“能产出”推向“生产可用”的细粒度评测；AI-assisted review 研究提醒，自动化初稿可能降低写作成本，却把整合、裁决与责任压回 Area Chair；AI Harms 论文则尝试把散落事件整理成 taxonomy、dataset 与真实世界地图，说明治理正从原则走向可追踪证据。第二条主线是“AI 时代的工程底座”：Vite/Bun/Tokio 代表应用交付与运行时性能，Kafka/Arrow/Superset 代表数据流、列式交换与可视化分析，NVIDIA CUTLASS 则直指 GPU 线性代数内核。与此同时，“AI-resistance of materials science” 给出冷静提醒：在依赖实验、仪器与因果验证的领域，AI 更适合加速筛选，而非替代科学闭环。整体来看，今日叙事不是模型更大，而是评测更严、工程更重、责任更清晰。</div>
+  <div>**趋势一：从"能力展示"转向"可信评估"。** 今日arXiv集中出现三篇评估/治理类论文：DeskEval-Slides建立AI生成PPT的细粒度生产级基准；AI Harms论文构建AI伤害分类学并绘制全球分布图；同行评审研究量化AI辅助审稿对领域主席(Area Chair)工作量的真实影响。案例：DeskEval-Slides针对办公场景，说明评估标准正从"学术正确性"转向"生产可用性"。<br><br>**趋势二：AI负载驱动底层性能工具链竞赛。** GitHub Trending被vite、bun、tokio、cutlass、arrow占据。NVIDIA cutlass提供CUDA模板和Python DSL用于高性能线性代数，直接服务AI算子开发；Apache Arrow作为列式内存格式，是数据分析型AI应用的高速公路。案例：bun以"多合一极速JS运行时"对标Node，反映开发者对推理链路和工具启动速度的极致要求。</div>
   <div class="en">
     <div class="en-title">English</div>
-    With HuggingFace Papers and major-company blogs empty today, the signal comes mainly from GitHub and arXiv. One trend is verified output plus accountable judgment: DeskEval-Slides pushes presentation generation from “can produce” toward production-aligned evaluation; the AI-assisted review paper warns that drafting may be cheap while integration and decisions return to Area Chairs; the AI Harms work turns scattered incidents into a taxonomy, dataset, and real-world map. A second trend is the AI engineering base: Vite/Bun/Tokio speed delivery and runtimes, Kafka/Arrow/Superset strengthen streaming, columnar exchange, and analytics, while NVIDIA CUTLASS targets GPU linear algebra. The materials-science paper adds a sober counterpoint: in experimental domains, AI accelerates screening but does not replace closed-loop validation.
+    **Trend 1: From capability demos to trustworthy evaluation.** Three arXiv papers converge on assessment: DeskEval-Slides builds a production-aligned benchmark for AI-generated presentations; AI Harms offers a taxonomy and real-world map; the peer-review paper quantifies how AI-assisted reviewing shifts workload onto Area Chairs. Evaluation criteria are shifting from academic correctness toward production usability.<br><br>**Trend 2: AI workloads fuel a performance toolchain race.** GitHub Trending is dominated by vite, bun, tokio, cutlass, and arrow. NVIDIA's cutlass delivers CUDA templates plus a Python DSL for high-performance linear algebra, directly serving AI kernel development; Apache Arrow acts as the high-speed columnar backbone for data-intensive AI apps. Bun's all-in-one runtime challenge to Node reflects extreme demand for fast inference pipelines and tool startup.
   </div>
 </div>
 
 <div class="card">
   <h2>💡 实践启发</h2>
-  <div>- 给内部 LLM 办公产物加“可检查清单”：参考 DeskEval-Slides，先评结构、事实、版式与可用性，再看生成速度。<br>- 自动化评审只做草稿，不做终裁：保留人类 Area Chair 式角色，避免把责任错误地下放给模型。<br>- 建立轻量 AI 风险登记表：用 AI-harms taxonomy 记录场景、受影响人群、证据链接与处置状态。<br>- 数据/AI 项目优先选成熟件：Kafka、Arrow、Superset 组合适合快速搭可观测的数据与分析链路。<br>- 跟进 Bun/Vite 但设兼容闸门：性能收益要配回归测试，防止工具链升级破坏既有构建。</div>
+  <div>1. 引入生产级验收基准——DeskEval-Slides思路可复用于内部AI工具（如自动报表）验收，而非只看demo效果<br>2. 试点自托管替代云服务——immich表明照片/视频管理可私有化，隐私敏感场景优先评估<br>3. 建立AI风险清单——参考AI Harms分类学，按业务场景梳理潜在伤害并制定预案<br>4. 升级构建工具链——bun/vite对现有Node项目可渐进替换，CI和Dev启动速度收益直接<br>5. 警惕AI万能叙事——材料科学论文提醒：落地前先用小样本验证领域"AI抗性"</div>
   <div class="en">
     <div class="en-title">English</div>
-    - Add a verification checklist for LLM office artifacts: score structure, facts, layout, and usability before speed.<br>- Let automation draft reviews, not decide them: keep a human AC-like role for integration and accountability.<br>- Maintain a lightweight AI-risk register: log scenario, affected users, evidence links, and mitigation status.<br>- Prefer proven data components: Kafka, Arrow, and Superset form a practical analytics backbone.<br>- Adopt Bun/Vite with compatibility gates: require regression tests so toolchain gains do not break builds.
+    1. Adopt production-grade acceptance benchmarks—DeskEval-Slides' approach suits internal AI tools beyond demos<br>2. Pilot self-hosted alternatives—immich shows photo/video management can be privatized for privacy-sensitive cases<br>3. Build an AI risk register—use the AI Harms taxonomy to map harms by business scenario<br>4. Upgrade the build toolchain—bun/vite can progressively replace Node for faster CI and dev startup<br>5. Beware AI-ubiquity narratives—the materials science paper urges small-sample validation of domain resistance first
   </div>
 </div>
 
@@ -125,7 +125,7 @@ The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework i
 </div>
 
 <footer style="text-align:center;color:#555;margin-top:40px">
-  生成于 2026-12-23 08:00 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+  生成于 2026-12-23 08:01 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
 </footer>
 </body>
 </html>
