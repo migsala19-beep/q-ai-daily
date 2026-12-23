@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 | 2026-12-23</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:800px;margin:0 auto;padding:20px;background:#0a0a12;color:#e8e8e8;line-height:1.7}
+h1{color:#00d4aa;border-bottom:2px solid #00d4aa;padding-bottom:10px}
+h2{color:#00d4aa;margin-top:32px;font-size:1.3em}
+h3{color:#888;margin-top:24px;font-size:1em;border-bottom:1px solid #333;padding-bottom:6px}
+.card{background:#12121e;border-radius:14px;padding:20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,212,170,0.08)}
+a{color:#4ecdc4;text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:20px;list-style:none}
+li{margin:8px 0}
+li::before{content:"•";color:#00d4aa;margin-right:8px}
+.back{display:inline-block;margin-bottom:20px;color:#888}
+.tag{display:inline-block;background:#00d4aa20;color:#00d4aa;padding:2px 10px;border-radius:20px;font-size:12px;margin-right:6px}
+.empty{color:#666;font-style:italic}
+.en{color:#999;font-size:14px;margin-top:10px;padding:10px 0;border-top:1px dashed #333}
+.en-title{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.source-count{display:inline-block;background:#1a1a2e;color:#888;padding:2px 8px;border-radius:12px;font-size:12px;margin-left:8px}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← 返回首页</a>
+<h1>🔔 AI 日报 — 2026-12-23</h1>
+<div style="margin-bottom:20px">
+  <span class="tag">中英对照</span>
+  <span class="tag">执行摘要</span>
+  <span class="tag">深度研究</span>
+  <span class="tag">实践启发</span>
+</div>
+
+<div class="card">
+  <h2>📊 执行摘要</h2>
+  <div>- AI评审仍需人类把关<br>- PPT生成评测受关注<br>- AI危害图谱数据集出现<br>- 材料科学仍抗AI自动化<br>- 数据与高性能底座活跃</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - AI-assisted peer review still needs human judgment.<br>- Presentation-generation evaluation is gaining attention.<br>- A new AI-harms taxonomy and dataset emerged.<br>- Materials science resists full AI automation.<br>- Data and high-performance infrastructure remain hot.
+  </div>
+</div>
+
+<div class="card">
+  <h2>🔬 深度研究报告</h2>
+  <div>今日 HuggingFace Papers 与大厂博客为空，信号主要来自 GitHub Trending 与 arXiv。第一条主线是“可验证产出与责任边界”：DeskEval-Slides 把 LLM 办公生成从“能产出”推向“生产可用”的细粒度评测；AI-assisted review 研究提醒，自动化初稿可能降低写作成本，却把整合、裁决与责任压回 Area Chair；AI Harms 论文则尝试把散落事件整理成 taxonomy、dataset 与真实世界地图，说明治理正从原则走向可追踪证据。第二条主线是“AI 时代的工程底座”：Vite/Bun/Tokio 代表应用交付与运行时性能，Kafka/Arrow/Superset 代表数据流、列式交换与可视化分析，NVIDIA CUTLASS 则直指 GPU 线性代数内核。与此同时，“AI-resistance of materials science” 给出冷静提醒：在依赖实验、仪器与因果验证的领域，AI 更适合加速筛选，而非替代科学闭环。整体来看，今日叙事不是模型更大，而是评测更严、工程更重、责任更清晰。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    With HuggingFace Papers and major-company blogs empty today, the signal comes mainly from GitHub and arXiv. One trend is verified output plus accountable judgment: DeskEval-Slides pushes presentation generation from “can produce” toward production-aligned evaluation; the AI-assisted review paper warns that drafting may be cheap while integration and decisions return to Area Chairs; the AI Harms work turns scattered incidents into a taxonomy, dataset, and real-world map. A second trend is the AI engineering base: Vite/Bun/Tokio speed delivery and runtimes, Kafka/Arrow/Superset strengthen streaming, columnar exchange, and analytics, while NVIDIA CUTLASS targets GPU linear algebra. The materials-science paper adds a sober counterpoint: in experimental domains, AI accelerates screening but does not replace closed-loop validation.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💡 实践启发</h2>
+  <div>- 给内部 LLM 办公产物加“可检查清单”：参考 DeskEval-Slides，先评结构、事实、版式与可用性，再看生成速度。<br>- 自动化评审只做草稿，不做终裁：保留人类 Area Chair 式角色，避免把责任错误地下放给模型。<br>- 建立轻量 AI 风险登记表：用 AI-harms taxonomy 记录场景、受影响人群、证据链接与处置状态。<br>- 数据/AI 项目优先选成熟件：Kafka、Arrow、Superset 组合适合快速搭可观测的数据与分析链路。<br>- 跟进 Bun/Vite 但设兼容闸门：性能收益要配回归测试，防止工具链升级破坏既有构建。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - Add a verification checklist for LLM office artifacts: score structure, facts, layout, and usability before speed.<br>- Let automation draft reviews, not decide them: keep a human AC-like role for integration and accountability.<br>- Maintain a lightweight AI-risk register: log scenario, affected users, evidence links, and mitigation status.<br>- Prefer proven data components: Kafka, Arrow, and Superset form a practical analytics backbone.<br>- Adopt Bun/Vite with compatibility gates: require regression tests so toolchain gains do not break builds.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💬 原始资讯</h2>
+
+  <h3>GitHub Trending <span class="source-count">8 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://github.com/vitejs/vite" target="_blank" style="font-weight:600">vitejs/vite</a>
+            <span style="color:#888;font-size:13px"> — Next generation frontend tooling. It's fast!</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/immich-app/immich" target="_blank" style="font-weight:600">immich-app/immich</a>
+            <span style="color:#888;font-size:13px"> — High performance self-hosted photo and video management solution.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/apache/superset" target="_blank" style="font-weight:600">apache/superset</a>
+            <span style="color:#888;font-size:13px"> — Apache Superset is a Data Visualization and Data Exploration Platform</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/oven-sh/bun" target="_blank" style="font-weight:600">oven-sh/bun</a>
+            <span style="color:#888;font-size:13px"> — Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/NVIDIA/cutlass" target="_blank" style="font-weight:600">NVIDIA/cutlass</a>
+            <span style="color:#888;font-size:13px"> — CUDA Templates and Python DSLs for High-Performance Linear Algebra</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/tokio-rs/tokio" target="_blank" style="font-weight:600">tokio-rs/tokio</a>
+            <span style="color:#888;font-size:13px"> — A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/apache/kafka" target="_blank" style="font-weight:600">apache/kafka</a>
+            <span style="color:#888;font-size:13px"> — Apache Kafka - A distributed event streaming platform</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/apache/arrow" target="_blank" style="font-weight:600">apache/arrow</a>
+            <span style="color:#888;font-size:13px"> — Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics</span>
+        </li></ul>
+
+  <h3>arXiv 论文 <span class="source-count">6 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.31364" target="_blank" style="font-weight:600">AI-resistance of materials science: the ch\^ateau fort in the AI era</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.31364v1 Announce Type: new 
+Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In expe</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.31382" target="_blank" style="font-weight:600">Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.31382v1 Announce Type: new 
+Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into relia</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.31455" target="_blank" style="font-weight:600">DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.31455v1 Announce Type: new 
+Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.31466" target="_blank" style="font-weight:600">AI Harms: Taxonomy, Dataset and Real-World Map</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.31466v1 Announce Type: new 
+Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on ma</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.31511" target="_blank" style="font-weight:600">Directed open-endedness: a framework for inhabitable stories</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.31511v1 Announce Type: new 
+What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an underst</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.31537" target="_blank" style="font-weight:600">Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.31537v1 Announce Type: new 
+The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adopti</span>
+        </li></ul>
+
+  <h3>HuggingFace Papers <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>大厂博客 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+</div>
+
+<footer style="text-align:center;color:#555;margin-top:40px">
+  生成于 2026-12-23 08:00 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+</footer>
+</body>
+</html>
