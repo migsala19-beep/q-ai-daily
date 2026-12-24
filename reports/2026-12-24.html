@@ -35,28 +35,28 @@ li::before{content:"•";color:#00d4aa;margin-right:8px}
 
 <div class="card">
   <h2>📊 执行摘要</h2>
-  <div>- AI Agent 内存优化成新热点<br>- 金融领域涌现专用基础模型<br>- 多Agent系统安全引关注<br>- 工作流自动化平台持续火热<br>- 兵棋推演AI辅助作战规划</div>
+  <div>- 多智能体内存优化成为新焦点（CoPack-Agents）<br>- 金融多智能体暴露间接提示注入风险（FinMAS）<br>- 医疗智能体进入专业基准评测阶段（CliniAtlas）<br>- 日内预测基础模型 HERMES 发布<br>- AI 作战推演自动化引发关注</div>
   <div class="en">
     <div class="en-title">English</div>
-    - AI Agent memory optimization gains traction<br>- Domain-specific foundation models emerge in finance<br>- Multi-agent system security under scrutiny<br>- Workflow automation platforms remain hot<br>- AI wargaming aids operational planning
+    - Multi-agent memory optimization gains focus (CoPack-Agents)<br>- Financial multi-agent systems exposed to indirect prompt injection (FinMAS)<br>- Medical agents enter professional benchmark evaluation (CliniAtlas)<br>- Intraday forecasting foundation model HERMES released<br>- Automated AI wargaming draws attention
   </div>
 </div>
 
 <div class="card">
   <h2>🔬 深度研究报告</h2>
-  <div>**趋势一：AI Agent 基础设施轻量化与内存优化。** 随着单机部署多个AI Agent成为刚需，资源调度成为瓶颈。arXiv 论文《CoPack-Agents》针对单台内存受限的 Linux 主机，提出零交换内存回收和阶段感知 KV 缓存调度方案，解决了 stock vLLM 在共存数十个有状态 Agent 时的三大瓶颈。这与 GitHub Trending 中 n8n-io/n8n（Fair-code 工作流自动化平台，原生 AI 能力，400+ 集成）的走红形成呼应——二者都指向"让 AI Agent 高效、低成本地跑起来"这一工程刚需。<br><br>**趋势二：领域专用模型与垂直场景深度结合。** HERMES 是面向日内波动率与成交量预测的预训练基础模型，针对金融交易执行与风控的一分钟 K 线数据建模；CliniAtlas 则在 525 例 HealthBench 专业基准上评估医学 Agent 的可靠性。与此同时，《FinMAS》论文首次系统评估金融多 Agent 系统中的间接提示注入攻击，揭示垂直领域落地的安全风险。这些工作表明：通用大模型之后，"垂直场景+专用 harness+安全评估"正成为落地标配。</div>
+  <div>今日最值得关注的趋势是「AI Agent 从 Demo 走向高密度生产部署」。arXiv 的 CoPack-Agents 针对单机 tight-RAM Linux 上并行运行数十到数百个有状态 AI Agent 的场景，指出 stock Linux swap 与 vLLM 0.35.0 的三个瓶颈，并提出 Zero-Swap 内存回收与 Phase-Aware KV Scheduling。这说明 Agent 基础设施正在从“能跑”转向“稳定、低成本、可运维”。GitHub Trending 中 n8n（Fair-code workflow automation + native AI，400+ 集成）持续热门，也反映企业更倾向用可视化编排把 LLM 接入现有系统。<br><br>第二个方向是「高风险行业 Agent 的安全与评测体系成型」。FinMAS 评估金融多智能体系统中的间接 Prompt Injection；CliniAtlas 在 HealthBench 525 个专业病例上做多臂评测，验证结构化临床 harness 能减少安全边界遗漏、错误前提接受和引用缺失。加上 AI in Wargaming 论文，表明金融、医疗、国防等关键领域开始把 LLM 当作“可问责系统”而非聊天工具。</div>
   <div class="en">
     <div class="en-title">English</div>
-    **Trend 1: Lightweight AI Agent Infrastructure.** As co-locating dozens of stateful AI agents on a single host becomes common, resource scheduling emerges as a critical bottleneck. The CoPack-Agents paper introduces zero-swap memory reclamation and phase-aware KV scheduling to address stock vLLM limitations. This aligns with the popularity of n8n (fair-code workflow automation with native AI), both reflecting the engineering imperative to run agents efficiently and cheaply.<br><br>**Trend 2: Domain-Specific Foundation Models.** HERMES targets intraday volatility forecasting for trade execution and risk control, while CliniAtlas evaluates clinical agent reliability on a 525-case benchmark. Meanwhile, FinMAS systematically assesses indirect prompt injection in financial multi-agent systems, exposing security risks in vertical deployments. The pattern is clear: after general-purpose LLMs, "vertical scenario + dedicated harness + safety evaluation" is becoming the standard for real-world adoption.
+    Key trend: AI Agents are moving from demos to dense production deployment. CoPack-Agents targets tens to hundreds of stateful agents on a single tight-RAM Linux host with a local open-weights LLM, identifying bottlenecks in stock Linux swap and vLLM 0.35.0, and proposing Zero-Swap memory reclamation plus Phase-Aware KV Scheduling. This signals a shift from “it works” to operability, cost, and stability. n8n trending (workflow automation with native AI and 400+ integrations) reflects demand for visual orchestration of LLMs into business systems.<br><br>Second trend: safety and evaluation for high-stakes agents are maturing. FinMAS evaluates indirect prompt injection in financial multi-agent systems; CliniAtlas validates a structured clinical harness across 525 HealthBench cases to reduce safety-boundary omissions and flawed-premise acceptance. Together with AI wargaming research, finance, healthcare, and defense are treating LLMs as accountable systems rather than chatbots.
   </div>
 </div>
 
 <div class="card">
   <h2>💡 实践启发</h2>
-  <div>- 关注 n8n 等低代码 AI 自动化平台，可快速搭建内部工作流原型，降低 Agent 开发门槛<br>- 单机部署多个开源模型时，参考 CoPack-Agents 的内存管理思路，优先评估 vLLM 的 KV 缓存调度策略<br>- 金融/医疗等垂直领域应用落地前，必须同步设计安全评估方案（参考 FinMAS 的注入攻击测试框架）<br>- 高频交易或风控场景可跟踪 HERMES 类专用时序模型，其分钟级预测能力或优于通用 LLM 直接应用<br>- 对 huggingface/transformers 保持关注，其仍是新模型发布和微调的第一入口</div>
+  <div>- 若要自托管多 Agent：优先测试 RAM/ swap 行为，并参考 CoPack-Agents 的 Zero-Swap 与 KV 调度思路，避免内存抖动拖垮延迟。<br>- 金融场景上线 Agent 前：加入间接提示注入红队测试（外部文档、邮件、网页内容都可能携带指令）。<br>- 医疗/合规问答：不要直接裸调模型，使用结构化 harness（角色、边界、引用校验、分步校验）提升可靠性。<br>- 业务自动化落地：用 n8n 这类低代码+AI 平台做 POC，比自研 Agent 编排更快验证 ROI。<br>- 做交易执行/风控：可关注 HERMES 这类分钟级日内预测模型，评估是否优于现有特征工程方案。</div>
   <div class="en">
     <div class="en-title">English</div>
-    - Explore n8n for rapid AI workflow prototyping; its 400+ integrations lower agent development barriers<br>- When co-locating multiple open-weight models on one host, study CoPack-Agents' memory reclamation approach and evaluate vLLM KV scheduling<br>- Before deploying vertical AI applications in finance/healthcare, design safety evaluation frameworks first (see FinMAS's injection testing methodology)<br>- Track domain-specific time-series models like HERMES for intraday forecasting; they may outperform general LLMs on minute-level prediction tasks<br>- Keep huggingface/transformers on your radar; it remains the primary gateway for new model releases and fine-tuning
+    - For self-hosted multi-agent systems: test RAM/swap behavior and consider Zero-Swap plus KV scheduling ideas to avoid latency collapse.<br>- Before deploying finance agents: add red-team tests for indirect prompt injection via documents, emails, and web content.<br>- For medical/compliance Q&A: avoid raw model calls; use a structured harness with boundaries, citation checks, and staged verification.<br>- For business automation: prototype with low-code AI platforms like n8n to validate ROI faster than custom orchestration.<br>- For trading/risk workflows: evaluate HERMES-style minute-level forecasting against current feature-engineering baselines.
   </div>
 </div>
 
