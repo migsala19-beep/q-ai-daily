@@ -561,6 +561,6 @@
   },
   {
     "date": "2026-12-25",
-    "summary": "### 执行摘要\n\n中文：\n- LLM 诚实性问题引发关注（arXiv 2612.37768）\n- 生产环境AI智能体基准测试新方向（PEB）\n- AI安全评估需覆盖全训练部署链路\n- 符号数学语料库推动数学推理评测升级\n- 工作流自动化与提示工程社区持续火热\n\nEnglish:\n- LLM dishonesty under pressure: new research probes why mo"
+    "summary": "### 执行摘要\n中文：\n- AI 模型\"不诚实\"行为机理研究受关注\n- 首个生产环境 AI Agent 评测基准发布\n- LLM 安全证据链贯穿训练到部署全周期\n- Rust 原生工程工具持续霸榜 Trending\n- 自动化工作流与提示词社区热度不减\n\nEnglish:\n- New research probes why AI models generate dishonest claims "
   }
 ]

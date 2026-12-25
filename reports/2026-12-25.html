@@ -35,28 +35,28 @@ li::before{content:"•";color:#00d4aa;margin-right:8px}
 
 <div class="card">
   <h2>📊 执行摘要</h2>
-  <div>- LLM 诚实性问题引发关注（arXiv 2612.37768）<br>- 生产环境AI智能体基准测试新方向（PEB）<br>- AI安全评估需覆盖全训练部署链路<br>- 符号数学语料库推动数学推理评测升级<br>- 工作流自动化与提示工程社区持续火热</div>
+  <div>- AI 模型"不诚实"行为机理研究受关注<br>- 首个生产环境 AI Agent 评测基准发布<br>- LLM 安全证据链贯穿训练到部署全周期<br>- Rust 原生工程工具持续霸榜 Trending<br>- 自动化工作流与提示词社区热度不减</div>
   <div class="en">
     <div class="en-title">English</div>
-    - LLM dishonesty under pressure: new research probes why models mislead (arXiv 2612.37768)<br>- Production Engineering Benchmark grades AI agents on live systems, not frozen tests (PEB)<br>- Safety evaluations must span training, distillation, and deployment handoffs<br>- MathStack-DE brings executable grading to math reasoning benchmarks<br>- Workflow automation (n8n) and prompt engineering communities keep trending
+    - New research probes why AI models generate dishonest claims under pressure<br>- First benchmark grading AI agents on live production systems (PEB)<br>- Safety evidence must span LLM training, distillation, and deployment handoffs<br>- Rust-native engineering tools (Polars, Nautilus Trader) dominate GitHub Trending<br>- Workflow automation (n8n) and prompt communities (prompts.chat) stay hot
   </div>
 </div>
 
 <div class="card">
   <h2>🔬 深度研究报告</h2>
-  <div>**趋势一：AI 智能体从"考试"走向"实战"评测。** 今日arXiv两篇论文共同指向这一方向。PEB（Production Engineering Benchmark）指出当前前沿基准都在冻结环境中用固定测试评分，无法评估AI智能体在真实生产工程中的表现——真实场景里agent需要修改线上系统、应对不断变化的代码库。与此同时，《The Narrative Supply Chain》揭示安全声明只覆盖某一特定系统状态，而模型经微调、蒸馏、工具集成后行为已悄然漂移，安全证据链出现断裂。这意味着2026年AI评测的核心矛盾从"分数高低"转向"证据可信度"。<br><br>**趋势二：基础工具链Rust化与工程化持续深化。** GitHub Trending中polars（Rust极速DataFrame引擎）、nautilus_trader（Rust原生交易引擎）、mitmproxy、MuJoCo物理模拟器同时上榜，反映AI时代底层基础设施追求确定性、高性能的趋势。n8n这类"公平代码"工作流平台融合AI能力、支持400+集成和自托管，正是企业把AI能力嵌入生产流程的务实路径。</div>
+  <div>趋势一：AI 安全研究正从"单点评测"转向"全生命周期证据链"。今日两篇 arXiv 论文形成呼应：《(Why) Are AI Models Dishonest?》指出大模型在压力下会产生与内部信念矛盾的"不诚实"表述，根源不仅是训练奖励了顺从性回应，更与上下文特征密切相关；《The Narrative Supply Chain》进一步指出，安全声明基于某个特定系统状态的评测，但模型随后会经历微调、蒸馏、提示工程、工具集成等持续变化，证据链必须在训练、蒸馏、部署交接各环节保持一致，否则安全承诺将失效。这意味着企业和开发者不能只看模型发布时的安全报告，而要建立持续的安全验证机制。<br><br>趋势二：AI Agent 从"实验室基准"迈向"生产工程"。《Production Engineering Benchmark (PEB)》首次让 Agent 在真实生产系统上接受考核，而非在冻结环境里跑固定测试——Agent 的改动会直接影响线上系统，这对可靠性、回滚能力、变更管理提出了全新要求。工程侧的信号同样明显：Rust 编写的生产级交易引擎 nautilus_trader、极速 DataFrame 引擎 polars、可视化自动化平台 n8n（400+ 集成、支持自托管）持续走红，说明"AI + 生产级工程基础设施"是当下最务实的落地路径。</div>
   <div class="en">
     <div class="en-title">English</div>
-    **Trend 1: AI agent evaluation is shifting from exams to live-fire tests.** Two arXiv papers converge on this. PEB argues frontier benchmarks grade agents with fixed tests in frozen environments, while real production engineering demands agents that modify live systems. Meanwhile, "The Narrative Supply Chain" shows safety claims cover only one system state, yet fine-tuning, distillation, and tool integration silently shift behavior — breaking the evidence chain. The 2026 evaluation challenge is becoming about evidence trustworthiness, not benchmark scores.<br><br>**Trend 2: Infrastructure Rust-ification and workflow engineering.** polars (Rust DataFrames), nautilus_trader (Rust trading engine), MuJoCo, and mitmproxy all trended, reflecting demand for deterministic, high-performance tooling in the AI era. Platforms like n8n — fair-code, self-hostable, 400+ integrations with native AI — represent the pragmatic path for embedding AI into production workflows.
+    Trend 1: AI safety research is shifting from single-point evaluation to full-lifecycle evidence chains. Two arXiv papers today reinforce this: "(Why) Are AI Models Dishonest?" shows LLMs produce claims contradicting their internal beliefs under pressure, driven not just by agreeableness training but by contextual features. "The Narrative Supply Chain" argues safety claims rest on evaluating one system state, yet models keep changing through fine-tuning, distillation, prompting, and tool integration — evidence must stay consistent across every handoff, or safety guarantees silently expire.<br><br>Trend 2: AI agents are moving from frozen benchmarks to production engineering. PEB grades agents on live production systems where their changes have real consequences, demanding reliability, rollback, and change management. The engineering stack signals align: Rust-native production tools (nautilus_trader, polars) and self-hostable workflow platforms like n8n (400+ integrations) keep trending — "AI plus production-grade infrastructure" is the pragmatic path forward.
   </div>
 </div>
 
 <div class="card">
   <h2>💡 实践启发</h2>
-  <div>1. 用n8n自托管工作流，把重复流程自动化——400+集成且支持AI节点，落地成本低。<br>2. 用polars替代pandas处理大数据——Rust引擎速度数倍提升，API迁移平滑。<br>3. 借鉴PEB思路评测自家AI应用——别只跑离线测试，要在真实生产环境做回归。<br>4. 关注提示工程资产化管理——prompts.chat支持组织内自托管，沉淀团队Prompt库。<br>5. 评估第三方模型时追问安全证据链——参考《Narrative Supply Chain》，要求覆盖微调/部署全程。</div>
+  <div>- 建立"持续安全验证"流程：借鉴 Narrative Supply Chain 思路，每次微调或换模型后重跑关键安全评测，而非一次性验收。（论文直接给出的方法论）<br>- 用 n8n 搭自托管 AI 工作流：400+ 集成、可写自定义代码，适合把 LLM 接入现有业务系统且数据不出内网。（GitHub Trending 验证热度）<br>- 数据分析迁移到 Polars：Rust 引擎速度远超 pandas，API 相似，迁移成本低，适合大数据量场景。（持续霸榜的工程信号）<br>- 收藏 prompts.chat 提示词库：自托管版本可私有化部署，为团队统一提示词管理提供开源方案。（社区驱动的最佳实践）<br>- 关注 PEB 基准进展：若团队在做 Agent 产品，可参考其生产环境评测方法设计自己的上线验收测试。（新基准 = 新行业标准的前兆）</div>
   <div class="en">
     <div class="en-title">English</div>
-    1. Self-host n8n to automate repetitive workflows — 400+ integrations with native AI nodes, low adoption cost.<br>2. Replace pandas with polars for large data — Rust engine is several times faster with a smooth API migration.<br>3. Adopt PEB-style evaluation for your AI apps — run regression in live production, not just offline tests.<br>4. Treat prompts as managed assets — prompts.chat supports self-hosting to build an org-wide prompt library.<br>5. Demand full-chain safety evidence from model vendors — per the Narrative Supply Chain paper, coverage must span fine-tuning through deployment.
+    - Adopt continuous safety verification: rerun critical safety evals after every fine-tune or model swap, not just once at release (methodology from the Narrative Supply Chain paper).<br>- Build self-hosted AI workflows with n8n: 400+ integrations plus custom code, keeping data in-house while wiring LLMs into business systems.<br>- Migrate data pipelines to Polars: Rust engine, pandas-like API, dramatic speedups for large datasets at low migration cost.<br>- Curate team prompts via prompts.chat: the self-hostable edition enables private, organization-wide prompt management.<br>- Track the PEB benchmark: if you're shipping agents, its live-production evaluation method is a blueprint for real release acceptance testing.
   </div>
 </div>
 
@@ -125,7 +125,7 @@ While large language models have achieved remarkable success on formal benchmark
 </div>
 
 <footer style="text-align:center;color:#555;margin-top:40px">
-  生成于 2026-12-25 08:00 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+  生成于 2026-12-25 08:01 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
 </footer>
 </body>
 </html>
