@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 | 2026-12-25</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:800px;margin:0 auto;padding:20px;background:#0a0a12;color:#e8e8e8;line-height:1.7}
+h1{color:#00d4aa;border-bottom:2px solid #00d4aa;padding-bottom:10px}
+h2{color:#00d4aa;margin-top:32px;font-size:1.3em}
+h3{color:#888;margin-top:24px;font-size:1em;border-bottom:1px solid #333;padding-bottom:6px}
+.card{background:#12121e;border-radius:14px;padding:20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,212,170,0.08)}
+a{color:#4ecdc4;text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:20px;list-style:none}
+li{margin:8px 0}
+li::before{content:"•";color:#00d4aa;margin-right:8px}
+.back{display:inline-block;margin-bottom:20px;color:#888}
+.tag{display:inline-block;background:#00d4aa20;color:#00d4aa;padding:2px 10px;border-radius:20px;font-size:12px;margin-right:6px}
+.empty{color:#666;font-style:italic}
+.en{color:#999;font-size:14px;margin-top:10px;padding:10px 0;border-top:1px dashed #333}
+.en-title{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.source-count{display:inline-block;background:#1a1a2e;color:#888;padding:2px 8px;border-radius:12px;font-size:12px;margin-left:8px}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← 返回首页</a>
+<h1>🔔 AI 日报 — 2026-12-25</h1>
+<div style="margin-bottom:20px">
+  <span class="tag">中英对照</span>
+  <span class="tag">执行摘要</span>
+  <span class="tag">深度研究</span>
+  <span class="tag">实践启发</span>
+</div>
+
+<div class="card">
+  <h2>📊 执行摘要</h2>
+  <div>- LLM 诚实性问题引发关注（arXiv 2612.37768）<br>- 生产环境AI智能体基准测试新方向（PEB）<br>- AI安全评估需覆盖全训练部署链路<br>- 符号数学语料库推动数学推理评测升级<br>- 工作流自动化与提示工程社区持续火热</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - LLM dishonesty under pressure: new research probes why models mislead (arXiv 2612.37768)<br>- Production Engineering Benchmark grades AI agents on live systems, not frozen tests (PEB)<br>- Safety evaluations must span training, distillation, and deployment handoffs<br>- MathStack-DE brings executable grading to math reasoning benchmarks<br>- Workflow automation (n8n) and prompt engineering communities keep trending
+  </div>
+</div>
+
+<div class="card">
+  <h2>🔬 深度研究报告</h2>
+  <div>**趋势一：AI 智能体从"考试"走向"实战"评测。** 今日arXiv两篇论文共同指向这一方向。PEB（Production Engineering Benchmark）指出当前前沿基准都在冻结环境中用固定测试评分，无法评估AI智能体在真实生产工程中的表现——真实场景里agent需要修改线上系统、应对不断变化的代码库。与此同时，《The Narrative Supply Chain》揭示安全声明只覆盖某一特定系统状态，而模型经微调、蒸馏、工具集成后行为已悄然漂移，安全证据链出现断裂。这意味着2026年AI评测的核心矛盾从"分数高低"转向"证据可信度"。<br><br>**趋势二：基础工具链Rust化与工程化持续深化。** GitHub Trending中polars（Rust极速DataFrame引擎）、nautilus_trader（Rust原生交易引擎）、mitmproxy、MuJoCo物理模拟器同时上榜，反映AI时代底层基础设施追求确定性、高性能的趋势。n8n这类"公平代码"工作流平台融合AI能力、支持400+集成和自托管，正是企业把AI能力嵌入生产流程的务实路径。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    **Trend 1: AI agent evaluation is shifting from exams to live-fire tests.** Two arXiv papers converge on this. PEB argues frontier benchmarks grade agents with fixed tests in frozen environments, while real production engineering demands agents that modify live systems. Meanwhile, "The Narrative Supply Chain" shows safety claims cover only one system state, yet fine-tuning, distillation, and tool integration silently shift behavior — breaking the evidence chain. The 2026 evaluation challenge is becoming about evidence trustworthiness, not benchmark scores.<br><br>**Trend 2: Infrastructure Rust-ification and workflow engineering.** polars (Rust DataFrames), nautilus_trader (Rust trading engine), MuJoCo, and mitmproxy all trended, reflecting demand for deterministic, high-performance tooling in the AI era. Platforms like n8n — fair-code, self-hostable, 400+ integrations with native AI — represent the pragmatic path for embedding AI into production workflows.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💡 实践启发</h2>
+  <div>1. 用n8n自托管工作流，把重复流程自动化——400+集成且支持AI节点，落地成本低。<br>2. 用polars替代pandas处理大数据——Rust引擎速度数倍提升，API迁移平滑。<br>3. 借鉴PEB思路评测自家AI应用——别只跑离线测试，要在真实生产环境做回归。<br>4. 关注提示工程资产化管理——prompts.chat支持组织内自托管，沉淀团队Prompt库。<br>5. 评估第三方模型时追问安全证据链——参考《Narrative Supply Chain》，要求覆盖微调/部署全程。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    1. Self-host n8n to automate repetitive workflows — 400+ integrations with native AI nodes, low adoption cost.<br>2. Replace pandas with polars for large data — Rust engine is several times faster with a smooth API migration.<br>3. Adopt PEB-style evaluation for your AI apps — run regression in live production, not just offline tests.<br>4. Treat prompts as managed assets — prompts.chat supports self-hosting to build an org-wide prompt library.<br>5. Demand full-chain safety evidence from model vendors — per the Narrative Supply Chain paper, coverage must span fine-tuning through deployment.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💬 原始资讯</h2>
+
+  <h3>GitHub Trending <span class="source-count">8 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://github.com/f/prompts.chat" target="_blank" style="font-weight:600">f/prompts.chat</a>
+            <span style="color:#888;font-size:13px"> — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/nautechsystems/nautilus_trader" target="_blank" style="font-weight:600">nautechsystems/nautilus_trader</a>
+            <span style="color:#888;font-size:13px"> — Production-grade Rust-native trading engine with deterministic event-driven architecture</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/mitmproxy/mitmproxy" target="_blank" style="font-weight:600">mitmproxy/mitmproxy</a>
+            <span style="color:#888;font-size:13px"> — An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/pola-rs/polars" target="_blank" style="font-weight:600">pola-rs/polars</a>
+            <span style="color:#888;font-size:13px"> — Extremely fast Query Engine for DataFrames, written in Rust</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/projectdiscovery/nuclei-templates" target="_blank" style="font-weight:600">projectdiscovery/nuclei-templates</a>
+            <span style="color:#888;font-size:13px"> — Community curated list of templates for the nuclei engine to find security vulnerabilities.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/n8n-io/n8n" target="_blank" style="font-weight:600">n8n-io/n8n</a>
+            <span style="color:#888;font-size:13px"> — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/google-deepmind/mujoco" target="_blank" style="font-weight:600">google-deepmind/mujoco</a>
+            <span style="color:#888;font-size:13px"> — Multi-Joint dynamics with Contact. A general purpose physics simulator.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/jaywcjlove/awesome-mac" target="_blank" style="font-weight:600">jaywcjlove/awesome-mac</a>
+            <span style="color:#888;font-size:13px"> —  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.</span>
+        </li></ul>
+
+  <h3>arXiv 论文 <span class="source-count">6 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.37768" target="_blank" style="font-weight:600">(Why) Are AI Models Dishonest?</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.37768v1 Announce Type: new 
+Large language models may generate "dishonest" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to t</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.37838" target="_blank" style="font-weight:600">Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.37838v1 Announce Type: new 
+AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environment</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.37840" target="_blank" style="font-weight:600">The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.37840v1 Announce Type: new 
+Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are la</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.37875" target="_blank" style="font-weight:600">MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.37875v1 Announce Type: new 
+Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one q</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.37879" target="_blank" style="font-weight:600">Rethinking Abstraction in AI</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.37879v1 Announce Type: new 
+As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. T</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.37882" target="_blank" style="font-weight:600">From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.37882v1 Announce Type: new 
+While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions</span>
+        </li></ul>
+
+  <h3>HuggingFace Papers <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>大厂博客 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+</div>
+
+<footer style="text-align:center;color:#555;margin-top:40px">
+  生成于 2026-12-25 08:00 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+</footer>
+</body>
+</html>

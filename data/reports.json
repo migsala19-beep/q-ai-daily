@@ -558,5 +558,9 @@
   {
     "date": "2026-12-24",
     "summary": "### 执行摘要\n中文：\n- 多智能体内存优化成为新焦点（CoPack-Agents）\n- 金融多智能体暴露间接提示注入风险（FinMAS）\n- 医疗智能体进入专业基准评测阶段（CliniAtlas）\n- 日内预测基础模型 HERMES 发布\n- AI 作战推演自动化引发关注\n\nEnglish:\n- Multi-agent memory optimization gains focus (CoPa"
+  },
+  {
+    "date": "2026-12-25",
+    "summary": "### 执行摘要\n\n中文：\n- LLM 诚实性问题引发关注（arXiv 2612.37768）\n- 生产环境AI智能体基准测试新方向（PEB）\n- AI安全评估需覆盖全训练部署链路\n- 符号数学语料库推动数学推理评测升级\n- 工作流自动化与提示工程社区持续火热\n\nEnglish:\n- LLM dishonesty under pressure: new research probes why mo"
   }
 ]
