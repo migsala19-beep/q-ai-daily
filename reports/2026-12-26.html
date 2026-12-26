@@ -35,28 +35,28 @@ li::before{content:"•";color:#00d4aa;margin-right:8px}
 
 <div class="card">
   <h2>📊 执行摘要</h2>
-  <div>- 语言模型可从权重推断DNA/蛋白质模型特性<br>- AI对齐研究自动化成安全领域新范式<br>- 亚亿级参数医学基础模型 workflow 发布<br>- 提示词工程工具 prompts.chat 再度登榜<br>- AI 辅助卫星调度实现增量优化突破</div>
+  <div>- 模型权重可解读，AI for Science 迎新工具<br>- 超对齐范式转移：从控制转向自动化研究<br>- 医疗小模型（<1亿参数）新范式浮现<br>- 可扩展定律跨领域外推存疑<br>- 开发工具链活跃：Transformers、Pydantic 上榜</div>
   <div class="en">
     <div class="en-title">English</div>
-    - Language models can infer properties of DNA/protein models from weights<br>- Safe automated alignment research emerges as new paradigm<br>- Sub-100M parameter medical foundation model workflow released<br>- Prompt engineering tool prompts.chat trends again<br>- AI-assisted satellite scheduling achieves incremental optimization
+    - Model weights become interpretable, boosting AI for Science<br>- Superalignment shifts from control to automated research<br>- Sub-100M medical foundation models emerge as a new paradigm<br>- Scaling laws face cross-domain extrapolation doubts<br>- Dev toolchain stays hot: Transformers and Pydantic trend
   </div>
 </div>
 
 <div class="card">
   <h2>🔬 深度研究报告</h2>
-  <div>**趋势一：AI 安全研究的自动化转向。** Safe Automated Research 论文提出将超级对齐问题从"控制超级智能"重新定义为"创建可信的研究自动化系统"。随着 AI 系统接近人类水平的推理能力，利用 AI 加速对齐研究本身成为可行路径。这标志安全社区正从被动防御转向主动利用 AI 解决 AI 问题，可能重塑整个安全研究范式。<br><br>**趋势二：语言模型作为科学推断工具。** What Language Model Agents Can Infer from the Weights of DNA and Protein Models 展示了 LM agents 直接从神经网络权重推断模型学习到的生物学特性，包括识别训练数据中的物种来源。该方法为生物信息学提供了全新的模型审计手段，无需访问原始数据即可理解模型行为，对数据隐私敏感的生物研究意义重大。</div>
+  <div>今日两条线索值得关注。第一是“从权重看模型所学”正成为可复用的研究手段。arXiv:2612.39780 报告语言模型代理可直接从 DNA/蛋白质模型权重推断其训练数据来源，这意味着生物模型的“审计”与“溯源”有了新路径；配合 arXiv:2612.39824 提出的 <1亿参数医疗解码器模型工作流（合成数据生成+架构超参优化），共同指向一个趋势：领域特化小模型+合成数据+可解释性分析，正在成为医疗/生物 AI 的务实路线，而非盲目堆参数。第二是对齐研究的范式转移。arXiv:2612.39815 将超对齐问题从“控制超级智能”重新定义为“创建可信的自动化对齐研究”，把 AI 接近人类推理能力视为加速对齐的机遇而非纯粹风险。但 arXiv:2612.39836 泼了冷水：跨领域基准显示性能曲线可能倒退，可扩展定律未必能外推。启示是：既要积极利用 AI 加速研究，也要对“规模必然带来能力”的假设保持验证。</div>
   <div class="en">
     <div class="en-title">English</div>
-    **Trend 1: Automation of AI safety research.** The "Safe Automated Research" thesis reframes superalignment from controlling superintelligence to creating trustworthy research automation. As AI approaches human-level reasoning, leveraging AI to accelerate alignment research itself becomes viable. This marks a shift from passive defense to actively using AI to solve AI problems.<br><br>**Trend 2: Language models as scientific inference tools.** The paper on DNA/protein model weight inference demonstrates that LM agents can extract biological properties directly from neural network weights, including identifying species in training data. This offers a novel model auditing approach for bioinformatics, enabling model understanding without accessing raw data — significant for privacy-sensitive biological research.
+    Two threads stand out. First, "reading what models learned from their weights" is becoming a practical technique. arXiv:2612.39780 shows LM agents can infer training-data sources of DNA/protein models directly from weights, enabling auditability and provenance tracking for biological models. Together with arXiv:2612.39824's workflow for sub-100M medical decoder models (synthetic data + hyperparameter optimization), this points to a pragmatic trend: domain-specialized small models, synthetic data, and interpretability analysis, rather than blind scaling. Second is a paradigm shift in alignment research. arXiv:2612.39815 reframes superalignment from controlling superintelligence to creating trustworthy automated alignment research, treating near-human AI reasoning as an opportunity to accelerate alignment. However, arXiv:2612.39836 cautions that performance curves can regress across domains, and scaling laws may not extrapolate. The takeaway: leverage AI to accelerate research, but keep validating the assumption that scale reliably delivers capability.
   </div>
 </div>
 
 <div class="card">
   <h2>💡 实践启发</h2>
-  <div>1. 尝试用 LM agents 审计现有模型权重 — 新方法无需原始数据即可推断模型特性，适用于数据受限场景。<br>2. 关注医学小模型落地机会 — Nano Medical Foundation Models 证明 <100M 参数模型经精细设计可胜任医学 QA，适合边缘部署。<br>3. 建立提示词管理规范 — prompts.chat 持续热门说明提示词工程仍是组织刚需，建议内部建立提示词库。<br>4. 跟踪 AI 安全自动化工具 — 对齐研究自动化可能催生新的安全评估工具和服务，值得提前布局。<br>5. 探索增量式 AI 优化模式 — 卫星调度论文的 DAIM 方法可借鉴到物流、资源调度等动态优化场景。</div>
+  <div>1. 评估小模型+合成数据方案——医疗/生物场景 <1亿参数已可起步，成本与合规更友好。<br>2. 大模型投资前先做小规模外推验证——跨领域性能可能倒退，先测再买卡。<br>3. 建立模型权重审计能力——生物/医疗模型溯源或成合规刚需，提前布局工具链。<br>4. 跟踪“自动化对齐研究”工具——安全领域可能涌现可集成的新框架。<br>5. 工具链优先选成熟活跃项目——Pydantic、Transformers、esbuild 持续维护，降低工程风险。</div>
   <div class="en">
     <div class="en-title">English</div>
-    1. Try using LM agents to audit model weights — this new method infers model properties without raw data access, ideal for data-constrained scenarios.<br>2. Watch for medical small-model deployment opportunities — Nano Medical Foundation Models prove sub-100M parameter models can handle medical QA, suitable for edge deployment.<br>3. Establish prompt management standards — prompts.chat's continued popularity confirms prompt engineering remains an organizational necessity.<br>4. Track AI safety automation tools — automated alignment research may spawn new security assessment tools and services worth early positioning.<br>5. Explore incremental AI optimization patterns — the DAIM method from satellite scheduling can be adapted to logistics and dynamic resource allocation.
+    1. Evaluate small-model + synthetic-data stacks — sub-100M models are now viable for medical/bio use cases, with lower cost and compliance burden.<br>2. Validate extrapolation before scaling investment — cross-domain performance can regress, so test small before buying GPUs.<br>3. Build weight-audit capability — provenance checking for bio/medical models may become a compliance requirement.<br>4. Track automated alignment research tools — safety tooling may soon produce frameworks you can integrate.<br>5. Favor mature, active tooling — Pydantic, Transformers, and esbuild remain well-maintained, reducing engineering risk.
   </div>
 </div>
 
