@@ -562,5 +562,9 @@
   {
     "date": "2026-12-25",
     "summary": "### 执行摘要\n中文：\n- AI 模型\"不诚实\"行为机理研究受关注\n- 首个生产环境 AI Agent 评测基准发布\n- LLM 安全证据链贯穿训练到部署全周期\n- Rust 原生工程工具持续霸榜 Trending\n- 自动化工作流与提示词社区热度不减\n\nEnglish:\n- New research probes why AI models generate dishonest claims "
+  },
+  {
+    "date": "2026-12-26",
+    "summary": "### 执行摘要\n\n中文：\n- 语言模型可从权重推断DNA/蛋白质模型特性\n- AI对齐研究自动化成安全领域新范式\n- 亚亿级参数医学基础模型 workflow 发布\n- 提示词工程工具 prompts.chat 再度登榜\n- AI 辅助卫星调度实现增量优化突破\n\nEnglish:\n- Language models can infer properties of DNA/protein mode"
   }
 ]
