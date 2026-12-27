@@ -566,5 +566,9 @@
   {
     "date": "2026-12-26",
     "summary": "### 执行摘要\n\n中文：\n- 模型权重可解读，AI for Science 迎新工具\n- 超对齐范式转移：从控制转向自动化研究\n- 医疗小模型（<1亿参数）新范式浮现\n- 可扩展定律跨领域外推存疑\n- 开发工具链活跃：Transformers、Pydantic 上榜\n\nEnglish:\n- Model weights become interpretable, boosting AI for S"
+  },
+  {
+    "date": "2026-12-27",
+    "summary": "### 执行摘要\n中文：\n- GitHub 热榜以开源工具为主，AI 亮点有限\n- 语音转写老牌项目 Whisper 持续登榜\n- txtai 一体化 AI 框架值得关注\n- 提示词社区平台 prompts.chat 热度不减\n- 文档智能管理（paperless-ngx）受关注\n\nEnglish:\n- GitHub trending dominated by open-source tools;"
   }
 ]
