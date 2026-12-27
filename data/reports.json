@@ -569,6 +569,6 @@
   },
   {
     "date": "2026-12-27",
-    "summary": "### 执行摘要\n中文：\n- GitHub 热榜以开源工具为主，AI 亮点有限\n- 语音转写老牌项目 Whisper 持续登榜\n- txtai 一体化 AI 框架值得关注\n- 提示词社区平台 prompts.chat 热度不减\n- 文档智能管理（paperless-ngx）受关注\n\nEnglish:\n- GitHub trending dominated by open-source tools;"
+    "summary": "### 执行摘要\n中文：\n- Prompt 工程社区化：prompts.chat 登顶 Trending\n- Whisper 语音识别持续走红，开源语音赛道热度不减\n- txtai 一体化 AI 框架受关注，语义搜索+LLM编排成趋势\n- 今日 arXiv/HuggingFace/大厂博客源为空，论文信号缺席\n- 文档智能化（paperless-ngx）代表 AI 落地长尾场景\n\nEnglish:"
   }
 ]
