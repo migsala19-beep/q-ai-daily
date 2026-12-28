@@ -573,6 +573,6 @@
   },
   {
     "date": "2026-12-28",
-    "summary": "### 执行摘要\n中文：\n- 语音识别持续回归工程主线。\n- GPU仿真与机器人框架升温。\n- 测试自动化进入Agent基建。\n- 训练推理优化仍是硬需求。\n- 今日arXiv与博客数据为空。\n\nEnglish:\n- Speech recognition keeps re-centering engineering priorities.\n- GPU simulation and robotics"
+    "summary": "### 执行摘要\n中文：\n- AI 工程化升温：GPU 仿真与分布式训练受捧\n- 语音标杆 Whisper 重回热榜\n- Agent 网页操作基建趋熟：Playwright/Servo 上榜\n- 非 AI 工具链项目印证工程效率刚需\n\nEnglish:\n- AI engineering heats up: GPU simulation and distributed training gain t"
   }
 ]
