@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 | 2026-12-29</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:800px;margin:0 auto;padding:20px;background:#0a0a12;color:#e8e8e8;line-height:1.7}
+h1{color:#00d4aa;border-bottom:2px solid #00d4aa;padding-bottom:10px}
+h2{color:#00d4aa;margin-top:32px;font-size:1.3em}
+h3{color:#888;margin-top:24px;font-size:1em;border-bottom:1px solid #333;padding-bottom:6px}
+.card{background:#12121e;border-radius:14px;padding:20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,212,170,0.08)}
+a{color:#4ecdc4;text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:20px;list-style:none}
+li{margin:8px 0}
+li::before{content:"•";color:#00d4aa;margin-right:8px}
+.back{display:inline-block;margin-bottom:20px;color:#888}
+.tag{display:inline-block;background:#00d4aa20;color:#00d4aa;padding:2px 10px;border-radius:20px;font-size:12px;margin-right:6px}
+.empty{color:#666;font-style:italic}
+.en{color:#999;font-size:14px;margin-top:10px;padding:10px 0;border-top:1px dashed #333}
+.en-title{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.source-count{display:inline-block;background:#1a1a2e;color:#888;padding:2px 8px;border-radius:12px;font-size:12px;margin-left:8px}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← 返回首页</a>
+<h1>🔔 AI 日报 — 2026-12-29</h1>
+<div style="margin-bottom:20px">
+  <span class="tag">中英对照</span>
+  <span class="tag">执行摘要</span>
+  <span class="tag">深度研究</span>
+  <span class="tag">实践启发</span>
+</div>
+
+<div class="card">
+  <h2>📊 执行摘要</h2>
+  <div>- GPU仿真与机器人升温<br>- AI赋能运维与量化<br>- 语音与数据工具长青<br>- 开源工程落地加速</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - GPU-accelerated simulation and robotics gain visibility.<br>- AI expands into observability and quantitative research.<br>- Speech and streaming-data tools remain highly relevant.<br>- Open-source momentum favors practical engineering.
+  </div>
+</div>
+
+<div class="card">
+  <h2>🔬 深度研究报告</h2>
+  <div>方向一：仿真、机器人与高性能计算正在合流。NVIDIA/warp 用 Python 提供 GPU 加速仿真、机器人与机器学习能力，降低复杂实验的开发门槛；JoltPhysics 专注多核刚体物理与碰撞检测，已用于《地平线：西之绝境》《死亡搁浅2》。两者共同指向可复用计算底座的竞争：机器人训练、游戏与工业仿真都需要提升物理真实性和并行效率，“模型+环境+算力”的协同值得重点关注。<br><br>方向二：AI 正从单点模型嵌入领域工作流。apache/hertzbeat 将 AI 引入实时可观测性，指向异常发现与故障定位；microsoft/qlib 覆盖监督学习、市场动态建模与强化学习，并结合 RD-Agent 推动研发自动化，体现量化研究走向智能体协同。openai/whisper 的弱监督语音识别与 perspective 的流式数据可视化，则补齐语音理解到实时分析的工程链路。注意：其余三类来源今日均为空，以上仅反映 GitHub 热度，不代表学术热点全貌。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    Two trends stand out. First, simulation, robotics, and high-performance computing are converging around reusable engineering foundations. NVIDIA/warp provides Python-accessible, GPU-accelerated simulation for robotics and machine learning, lowering the barrier to building and running complex experiments. JoltPhysics, meanwhile, focuses on multicore-friendly rigid-body physics and collision detection, with deployments in games such as Horizon Forbidden West and Death Stranding 2. Together, they suggest that competitive advantage will increasingly come from coordinating models, simulation environments, and compute—not merely improving isolated model benchmarks.<br><br>Second, AI is moving from standalone models into domain-specific workflows. Apache HertzBeat applies AI to real-time observability, pointing toward more efficient anomaly detection and operational diagnosis. Microsoft Qlib supports supervised learning, market dynamics modeling, and reinforcement learning, while its connection with RD-Agent highlights automated research and development. In quantitative finance, this points toward agent-assisted hypothesis exploration, implementation, and evaluation rather than fully manual experimentation. OpenAI Whisper and Perspective complete a practical engineering chain from speech recognition to large-scale, streaming-data analytics. Because arXiv, Hugging Face, and company blogs returned no items today, these conclusions reflect GitHub engineering momentum rather than the full academic research landscape.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💡 实践启发</h2>
+  <div>- 用 Warp 搭建小型机器人并行仿真基准，先验证吞吐量与显存成本，再扩大训练规模。<br>- 基于 Qlib 复现量化因子基线，并将 RD-Agent 限定在假设生成和代码辅助，避免未审计策略直接交易。<br>- 在自有 AI 服务中试点 HertzBeat，把异常发现、指标下钻与人工复盘串成运维闭环。<br>- 组合 Whisper 与 Perspective 制作实时会议看板，快速演示从语音转写到数据可视化的一体化流程。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - Build a small parallel robotics simulation benchmark with Warp; measure throughput and memory costs before scaling training.<br>- Reproduce a baseline factor strategy with Qlib, limiting RD-Agent to hypothesis generation and coding assistance to reduce unaudited trading risk.<br>- Pilot HertzBeat on an internal AI service to connect anomaly detection, metric investigation, and human postmortems.<br>- Combine Whisper and Perspective into a live meeting dashboard to demonstrate an end-to-end speech-to-visualization workflow.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💬 原始资讯</h2>
+
+  <h3>GitHub Trending <span class="source-count">8 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://github.com/NVIDIA/warp" target="_blank" style="font-weight:600">NVIDIA/warp</a>
+            <span style="color:#888;font-size:13px"> — A Python framework for GPU-accelerated simulation, robotics, and machine learning.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/SimplifyJobs/Summer2027-Internships" target="_blank" style="font-weight:600">SimplifyJobs/Summer2027-Internships</a>
+            <span style="color:#888;font-size:13px"> — Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/jrouwe/JoltPhysics" target="_blank" style="font-weight:600">jrouwe/JoltPhysics</a>
+            <span style="color:#888;font-size:13px"> — A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/openai/whisper" target="_blank" style="font-weight:600">openai/whisper</a>
+            <span style="color:#888;font-size:13px"> — Robust Speech Recognition via Large-Scale Weak Supervision</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/jellyfin/jellyfin" target="_blank" style="font-weight:600">jellyfin/jellyfin</a>
+            <span style="color:#888;font-size:13px"> — The Free Software Media System - Server Backend & API</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/apache/hertzbeat" target="_blank" style="font-weight:600">apache/hertzbeat</a>
+            <span style="color:#888;font-size:13px"> — An AI-powered next-generation open source real-time observability system.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/microsoft/qlib" target="_blank" style="font-weight:600">microsoft/qlib</a>
+            <span style="color:#888;font-size:13px"> — Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped withhttps://github.com/microsoft/RD-Agentto automate R&D process.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/perspective-dev/perspective" target="_blank" style="font-weight:600">perspective-dev/perspective</a>
+            <span style="color:#888;font-size:13px"> — A data visualization and analytics component, especially well-suited for large and/or streaming datasets.</span>
+        </li></ul>
+
+  <h3>arXiv 论文 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>HuggingFace Papers <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>大厂博客 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+</div>
+
+<footer style="text-align:center;color:#555;margin-top:40px">
+  生成于 2026-12-29 08:00 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+</footer>
+</body>
+</html>
