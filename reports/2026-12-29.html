@@ -35,28 +35,28 @@ li::before{content:"•";color:#00d4aa;margin-right:8px}
 
 <div class="card">
   <h2>📊 执行摘要</h2>
-  <div>- GPU仿真与机器人升温<br>- AI赋能运维与量化<br>- 语音与数据工具长青<br>- 开源工程落地加速</div>
+  <div>- GPU仿真与机器人升温<br>- Whisper再登趋势榜<br>- AI可观测性受关注<br>- 量化研发自动化推进</div>
   <div class="en">
     <div class="en-title">English</div>
-    - GPU-accelerated simulation and robotics gain visibility.<br>- AI expands into observability and quantitative research.<br>- Speech and streaming-data tools remain highly relevant.<br>- Open-source momentum favors practical engineering.
+    - NVIDIA Warp draws attention to GPU simulation and robotics.<br>- OpenAI Whisper reappears on GitHub Trending.<br>- AI-powered observability gains visibility through Apache HertzBeat.<br>- Microsoft Qlib and RD-Agent highlight automated quantitative research.
   </div>
 </div>
 
 <div class="card">
   <h2>🔬 深度研究报告</h2>
-  <div>方向一：仿真、机器人与高性能计算正在合流。NVIDIA/warp 用 Python 提供 GPU 加速仿真、机器人与机器学习能力，降低复杂实验的开发门槛；JoltPhysics 专注多核刚体物理与碰撞检测，已用于《地平线：西之绝境》《死亡搁浅2》。两者共同指向可复用计算底座的竞争：机器人训练、游戏与工业仿真都需要提升物理真实性和并行效率，“模型+环境+算力”的协同值得重点关注。<br><br>方向二：AI 正从单点模型嵌入领域工作流。apache/hertzbeat 将 AI 引入实时可观测性，指向异常发现与故障定位；microsoft/qlib 覆盖监督学习、市场动态建模与强化学习，并结合 RD-Agent 推动研发自动化，体现量化研究走向智能体协同。openai/whisper 的弱监督语音识别与 perspective 的流式数据可视化，则补齐语音理解到实时分析的工程链路。注意：其余三类来源今日均为空，以上仅反映 GitHub 热度，不代表学术热点全貌。</div>
+  <div>今日 arXiv、HuggingFace 与博客来源为空，以下判断主要反映 GitHub Trending 的开源关注信号。趋势一：AI 工程正从模型训练延伸至仿真、机器人与运维。NVIDIA/warp 用 Python 提供 GPU 加速仿真、机器人与机器学习框架，降低高性能模拟的开发门槛；jrouwe/JoltPhysics 专注多核刚体物理与碰撞检测，已用于《Horizon Forbidden West》和《Death Stranding 2》，其工程思路对机器人仿真也有借鉴意义。apache/hertzbeat 以 AI 驱动的实时可观测性上榜，提示应用上线后，监控、告警与故障定位正成为重要配套。趋势二：垂直研发闭环正在自动化。microsoft/qlib 支持监督学习、市场动态建模与强化学习，并接入 RD-Agent 自动化研发流程，串联“想法—建模—验证—迭代”；perspective-dev/perspective 适合大型或流式数据分析，可补充实时洞察界面。openai/whisper 再上榜则说明，成熟开源工具仍有持续集成价值，热度回升不等同于技术突破。</div>
   <div class="en">
     <div class="en-title">English</div>
-    Two trends stand out. First, simulation, robotics, and high-performance computing are converging around reusable engineering foundations. NVIDIA/warp provides Python-accessible, GPU-accelerated simulation for robotics and machine learning, lowering the barrier to building and running complex experiments. JoltPhysics, meanwhile, focuses on multicore-friendly rigid-body physics and collision detection, with deployments in games such as Horizon Forbidden West and Death Stranding 2. Together, they suggest that competitive advantage will increasingly come from coordinating models, simulation environments, and compute—not merely improving isolated model benchmarks.<br><br>Second, AI is moving from standalone models into domain-specific workflows. Apache HertzBeat applies AI to real-time observability, pointing toward more efficient anomaly detection and operational diagnosis. Microsoft Qlib supports supervised learning, market dynamics modeling, and reinforcement learning, while its connection with RD-Agent highlights automated research and development. In quantitative finance, this points toward agent-assisted hypothesis exploration, implementation, and evaluation rather than fully manual experimentation. OpenAI Whisper and Perspective complete a practical engineering chain from speech recognition to large-scale, streaming-data analytics. Because arXiv, Hugging Face, and company blogs returned no items today, these conclusions reflect GitHub engineering momentum rather than the full academic research landscape.
+    With no arXiv, Hugging Face, or vendor-blog items in today’s input, these conclusions mainly reflect open-source attention on GitHub Trending rather than new research breakthroughs.<br><br>First, AI engineering is expanding from model training into simulation, robotics, and production operations. NVIDIA/warp offers a Python framework for GPU-accelerated simulation, robotics, and machine learning, lowering the barrier to high-performance simulation. jrouwe/JoltPhysics focuses on multicore-friendly rigid-body physics and collision detection and has been used in Horizon Forbidden West and Death Stranding 2, illustrating the value of scalable simulation infrastructure for games and offering relevant engineering lessons for robotics. apache/hertzbeat, described as an AI-powered real-time observability system, points to growing demand for monitoring, alerting, and troubleshooting after deployment.<br><br>Second, domain-specific research loops are becoming more automated. microsoft/qlib supports supervised learning, market-dynamics modeling, and reinforcement learning, while integrating RD-Agent to automate R&D processes. Together they suggest a workflow connecting ideation, modeling, validation, and iteration. perspective-dev/perspective, designed for large and streaming datasets, could serve as an analytics interface for such systems.<br><br>Finally, openai/whisper’s appearance shows that mature open-source tools can still attract fresh integration interest; renewed popularity does not necessarily mean a new technical advance.
   </div>
 </div>
 
 <div class="card">
   <h2>💡 实践启发</h2>
-  <div>- 用 Warp 搭建小型机器人并行仿真基准，先验证吞吐量与显存成本，再扩大训练规模。<br>- 基于 Qlib 复现量化因子基线，并将 RD-Agent 限定在假设生成和代码辅助，避免未审计策略直接交易。<br>- 在自有 AI 服务中试点 HertzBeat，把异常发现、指标下钻与人工复盘串成运维闭环。<br>- 组合 Whisper 与 Perspective 制作实时会议看板，快速演示从语音转写到数据可视化的一体化流程。</div>
+  <div>- 用 NVIDIA/warp 做小型仿真原型：验证 GPU 加速能否缩短策略测试周期。<br>- 用 Whisper 搭建本地语音转写：成熟开源方案适合快速落地会议纪要或客服质检。<br>- 试用 HertzBeat 监控 AI 服务：前置实时指标与告警，降低上线后的排障成本。<br>- 在 Qlib 中沙盒测试 RD-Agent：通过严格回测检验自动化研究收益，避免直接实盘。<br>- 用 Perspective 搭建流式看板：实时呈现回测或监控数据，便于快速发现异常。</div>
   <div class="en">
     <div class="en-title">English</div>
-    - Build a small parallel robotics simulation benchmark with Warp; measure throughput and memory costs before scaling training.<br>- Reproduce a baseline factor strategy with Qlib, limiting RD-Agent to hypothesis generation and coding assistance to reduce unaudited trading risk.<br>- Pilot HertzBeat on an internal AI service to connect anomaly detection, metric investigation, and human postmortems.<br>- Combine Whisper and Perspective into a live meeting dashboard to demonstrate an end-to-end speech-to-visualization workflow.
+    - Build a small prototype with NVIDIA/warp: test whether GPU acceleration shortens policy-testing cycles.<br>- Create a local transcription pipeline with Whisper: a mature open-source option enables rapid deployment for meeting notes or call-center quality checks.<br>- Trial Apache HertzBeat for AI-service monitoring: putting metrics and alerts in place early can reduce troubleshooting costs after deployment.<br>- Sandbox RD-Agent inside Qlib: use rigorous backtesting to evaluate automated research gains before considering live trading.<br>- Build a streaming dashboard with Perspective: live backtesting or monitoring data makes anomalies easier to spot.
   </div>
 </div>
 
