@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 | 2026-12-30</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:800px;margin:0 auto;padding:20px;background:#0a0a12;color:#e8e8e8;line-height:1.7}
+h1{color:#00d4aa;border-bottom:2px solid #00d4aa;padding-bottom:10px}
+h2{color:#00d4aa;margin-top:32px;font-size:1.3em}
+h3{color:#888;margin-top:24px;font-size:1em;border-bottom:1px solid #333;padding-bottom:6px}
+.card{background:#12121e;border-radius:14px;padding:20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,212,170,0.08)}
+a{color:#4ecdc4;text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:20px;list-style:none}
+li{margin:8px 0}
+li::before{content:"•";color:#00d4aa;margin-right:8px}
+.back{display:inline-block;margin-bottom:20px;color:#888}
+.tag{display:inline-block;background:#00d4aa20;color:#00d4aa;padding:2px 10px;border-radius:20px;font-size:12px;margin-right:6px}
+.empty{color:#666;font-style:italic}
+.en{color:#999;font-size:14px;margin-top:10px;padding:10px 0;border-top:1px dashed #333}
+.en-title{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.source-count{display:inline-block;background:#1a1a2e;color:#888;padding:2px 8px;border-radius:12px;font-size:12px;margin-left:8px}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← 返回首页</a>
+<h1>🔔 AI 日报 — 2026-12-30</h1>
+<div style="margin-bottom:20px">
+  <span class="tag">中英对照</span>
+  <span class="tag">执行摘要</span>
+  <span class="tag">深度研究</span>
+  <span class="tag">实践启发</span>
+</div>
+
+<div class="card">
+  <h2>📊 执行摘要</h2>
+  <div>- Mamba预填充剪枝提效<br>- GPU仿真框架受关注<br>- Whisper语音识别再受关注<br>- AI个性化瑜伽引讨论<br>- 高速JSON解析需求不减</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - Pruning targets faster Mamba prefill.<br>- GPU simulation tools gain attention.<br>- Whisper remains relevant to developers.<br>- Personalized AI yoga sparks discussion.<br>- High-speed JSON parsing stays valuable.
+  </div>
+</div>
+
+<div class="card">
+  <h2>🔬 深度研究报告</h2>
+  <div>一、推理优化正在从“解码阶段快”转向“预填充也要省”。Mamba模型虽以自回归解码高效见长，ReBound论文指出其预填充仍需让每个提示词token经过每层，长上下文计算因此成为瓶颈。该方法的看点是无需训练、利用读出信息并围绕边界剪枝，同时让选定Mamba层保持全长处理。这代表一条更贴近现有部署的优化路线：不急于重训模型，先削减冗余计算，再验证延迟收益能否转化为稳定的业务价值。<br><br>二、AI工程底座与行业应用正在同步外延。NVIDIA Warp把GPU加速仿真、机器人与机器学习放进同一Python框架，适合构建仿真、训练与验证的闭环；JoltPhysics则体现高性能物理引擎在游戏和VR中的持续价值。与此同时，Whisper上榜更像生态热度的延续，而非能力突破；AI个性化瑜伽论文把姿态、呼吸与冥想纳入整体健康议题，提示机会不仅在识别精度，更在个性化反馈、隐私保护与效果验证。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    First, inference optimization is expanding from fast decoding to cheaper prefill. Although Mamba models are known for efficient autoregressive decoding, ReBound notes that prefill still processes every prompt token through every layer, making long-context ingestion a bottleneck. ReBound is notable for being training-free, readout-aware, and focused on boundary pruning while keeping the selected Mamba layer at full length. The broader direction is deployment-friendly optimization: reduce redundant computation before retraining, then verify that latency gains survive real accuracy and workload constraints.<br><br>Second, AI’s engineering foundations and application boundaries are expanding together. NVIDIA Warp combines GPU-accelerated simulation, robotics, and machine learning in one Python framework, enabling tighter simulation-to-learning loops. JoltPhysics likewise shows the continuing importance of high-performance simulation infrastructure for games and VR. Whisper’s presence suggests enduring ecosystem relevance rather than a new technical breakthrough. Meanwhile, the AI-assisted yoga paper broadens personalized health beyond posture recognition to breathing, meditation, and holistic well-being. The opportunity is meaningful, but credible products will need personalization, privacy safeguards, and evidence of outcomes—not merely attractive demonstrations.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💡 实践启发</h2>
+  <div>- 开展长提示词剪枝评测：优先复现ReBound，统一对比首token延迟与任务精度，理由是免训练路线更易低成本试点。<br>- 用Warp搭建仿真沙盒：先在GPU环境验证机器人控制策略，理由是可减少高成本的真机试错。<br>- 为Whisper建立领域测试集：纳入专业术语和噪声样本，理由是上榜热度不等于业务场景准确率。<br>- 审慎试点AI瑜伽辅助：先做动作记录和一般性提醒，理由是健康应用必须保留隐私与医疗安全边界。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - Benchmark long-prompt pruning: reproduce ReBound where possible and measure time-to-first-token alongside task accuracy, because training-free methods are cheaper to pilot.<br>- Build a simulation sandbox with Warp: validate robot control policies on GPUs before hardware trials, reducing expensive real-world iteration.<br>- Create a domain test set for Whisper: include specialist terminology and noisy audio, because repository popularity does not guarantee business accuracy.<br>- Pilot AI yoga assistance cautiously: start with movement logging and general reminders, preserving privacy and clear non-medical safety boundaries.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💬 原始资讯</h2>
+
+  <h3>GitHub Trending <span class="source-count">8 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://github.com/NVIDIA/warp" target="_blank" style="font-weight:600">NVIDIA/warp</a>
+            <span style="color:#888;font-size:13px"> — A Python framework for GPU-accelerated simulation, robotics, and machine learning.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/PowerShell/PowerShell" target="_blank" style="font-weight:600">PowerShell/PowerShell</a>
+            <span style="color:#888;font-size:13px"> — PowerShell for every system!</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/openai/whisper" target="_blank" style="font-weight:600">openai/whisper</a>
+            <span style="color:#888;font-size:13px"> — Robust Speech Recognition via Large-Scale Weak Supervision</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/jrouwe/JoltPhysics" target="_blank" style="font-weight:600">jrouwe/JoltPhysics</a>
+            <span style="color:#888;font-size:13px"> — A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/codecrafters-io/build-your-own-x" target="_blank" style="font-weight:600">codecrafters-io/build-your-own-x</a>
+            <span style="color:#888;font-size:13px"> — Master programming by recreating your favorite technologies from scratch.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/simdjson/simdjson" target="_blank" style="font-weight:600">simdjson/simdjson</a>
+            <span style="color:#888;font-size:13px"> — Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/seerr-team/seerr" target="_blank" style="font-weight:600">seerr-team/seerr</a>
+            <span style="color:#888;font-size:13px"> — Open-source media request and discovery manager for Jellyfin, Plex, and Emby.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/meshery/meshery" target="_blank" style="font-weight:600">meshery/meshery</a>
+            <span style="color:#888;font-size:13px"> — Meshery, the cloud native manager</span>
+        </li></ul>
+
+  <h3>arXiv 论文 <span class="source-count">6 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.41482" target="_blank" style="font-weight:600">ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.41482v1 Announce Type: new 
+Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.41516" target="_blank" style="font-weight:600">Penelope Chess: Two Paths to Victory</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.41516v1 Announce Type: new 
+Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queen</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.41536" target="_blank" style="font-weight:600">An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.41536v1 Announce Type: new 
+We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. T</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.41541" target="_blank" style="font-weight:600">AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.41541v1 Announce Type: new 
+In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized </span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.41563" target="_blank" style="font-weight:600">Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.41563v1 Announce Type: new 
+Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategie</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.41599" target="_blank" style="font-weight:600">A Tractable Circuit Zoo</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.41599v1 Announce Type: new 
+Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much p</span>
+        </li></ul>
+
+  <h3>HuggingFace Papers <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>大厂博客 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+</div>
+
+<footer style="text-align:center;color:#555;margin-top:40px">
+  生成于 2026-12-30 08:00 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+</footer>
+</body>
+</html>

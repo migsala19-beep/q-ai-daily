@@ -578,5 +578,9 @@
   {
     "date": "2026-12-29",
     "summary": "### 执行摘要\n中文：\n- GPU仿真与机器人升温\n- Whisper再登趋势榜\n- AI可观测性受关注\n- 量化研发自动化推进\n\nEnglish:\n- NVIDIA Warp draws attention to GPU simulation and robotics.\n- OpenAI Whisper reappears on GitHub Trending.\n- AI-powered ob"
+  },
+  {
+    "date": "2026-12-30",
+    "summary": "### 执行摘要\n中文：\n- Mamba预填充剪枝提效\n- GPU仿真框架受关注\n- Whisper语音识别再受关注\n- AI个性化瑜伽引讨论\n- 高速JSON解析需求不减\n\nEnglish:\n- Pruning targets faster Mamba prefill.\n- GPU simulation tools gain attention.\n- Whisper remains releva"
   }
 ]
