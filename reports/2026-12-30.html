@@ -35,28 +35,28 @@ li::before{content:"•";color:#00d4aa;margin-right:8px}
 
 <div class="card">
   <h2>📊 执行摘要</h2>
-  <div>- Mamba预填充剪枝提效<br>- GPU仿真框架受关注<br>- Whisper语音识别再受关注<br>- AI个性化瑜伽引讨论<br>- 高速JSON解析需求不减</div>
+  <div>- Mamba 预填充有免训练剪枝新法<br>- Whisper 语音模型再登热榜<br>- Warp 强化 GPU 仿真与机器人<br>- 高性能 JSON 仍是 AI 底座<br>- Lean 4 论文强调可验证推理</div>
   <div class="en">
     <div class="en-title">English</div>
-    - Pruning targets faster Mamba prefill.<br>- GPU simulation tools gain attention.<br>- Whisper remains relevant to developers.<br>- Personalized AI yoga sparks discussion.<br>- High-speed JSON parsing stays valuable.
+    - ReBound targets training-free Mamba prefill pruning.<br>- Whisper returns to GitHub trending.<br>- NVIDIA Warp highlights GPU simulation and robotics.<br>- High-throughput JSON remains critical AI infrastructure.
   </div>
 </div>
 
 <div class="card">
   <h2>🔬 深度研究报告</h2>
-  <div>一、推理优化正在从“解码阶段快”转向“预填充也要省”。Mamba模型虽以自回归解码高效见长，ReBound论文指出其预填充仍需让每个提示词token经过每层，长上下文计算因此成为瓶颈。该方法的看点是无需训练、利用读出信息并围绕边界剪枝，同时让选定Mamba层保持全长处理。这代表一条更贴近现有部署的优化路线：不急于重训模型，先削减冗余计算，再验证延迟收益能否转化为稳定的业务价值。<br><br>二、AI工程底座与行业应用正在同步外延。NVIDIA Warp把GPU加速仿真、机器人与机器学习放进同一Python框架，适合构建仿真、训练与验证的闭环；JoltPhysics则体现高性能物理引擎在游戏和VR中的持续价值。与此同时，Whisper上榜更像生态热度的延续，而非能力突破；AI个性化瑜伽论文把姿态、呼吸与冥想纳入整体健康议题，提示机会不仅在识别精度，更在个性化反馈、隐私保护与效果验证。</div>
+  <div>1. 推理优化正从“解码快”走向“预填充也快”。Mamba 等状态空间模型的自回归解码本身较高效，但提示词进入生成前仍要逐 token、逐层完成 prefill，长提示词下首 token 延迟因此更值得单独测量。ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill 的价值在于“免训练”和“读出感知”：它试图减少不必要的全长层计算，而不迫使部署方重新训练模型。对工程团队而言，这类方法比单纯追逐更高生成 tokens/s 更贴近实际体验，因为交互卡顿常发生在首个 token 之前。<br><br>2. AI 系统上限仍由基础软件栈决定。NVIDIA/warp 将 Python 易用性连接到 GPU 加速仿真、机器人与机器学习，反映具身智能需要更快、更可控的环境与物理试验；JoltPhysics 被多款大型游戏使用，则说明成熟物理引擎可成为仿真质量的参照。与此同时，simdjson 每秒解析 GB 级 JSON，并被 Milvus、ClickHouse 等系统采用，提醒我们 RAG 与向量检索的瓶颈未必在模型，而可能在数据摄取、序列化和解析。模型优化与数据、仿真基础设施优化应放在同一张性能预算表里。</div>
   <div class="en">
     <div class="en-title">English</div>
-    First, inference optimization is expanding from fast decoding to cheaper prefill. Although Mamba models are known for efficient autoregressive decoding, ReBound notes that prefill still processes every prompt token through every layer, making long-context ingestion a bottleneck. ReBound is notable for being training-free, readout-aware, and focused on boundary pruning while keeping the selected Mamba layer at full length. The broader direction is deployment-friendly optimization: reduce redundant computation before retraining, then verify that latency gains survive real accuracy and workload constraints.<br><br>Second, AI’s engineering foundations and application boundaries are expanding together. NVIDIA Warp combines GPU-accelerated simulation, robotics, and machine learning in one Python framework, enabling tighter simulation-to-learning loops. JoltPhysics likewise shows the continuing importance of high-performance simulation infrastructure for games and VR. Whisper’s presence suggests enduring ecosystem relevance rather than a new technical breakthrough. Meanwhile, the AI-assisted yoga paper broadens personalized health beyond posture recognition to breathing, meditation, and holistic well-being. The opportunity is meaningful, but credible products will need personalization, privacy safeguards, and evidence of outcomes—not merely attractive demonstrations.
+    Two directions stand out. First, inference optimization is expanding from autoregressive decoding to prefill. Mamba models decode efficiently, yet prompts must still traverse layers before generation begins. ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill proposes training-free, readout-aware boundary pruning to reduce unnecessary full-length computation. Its practical appeal is deployability: teams can evaluate it as an inference optimization rather than funding a new training run. It also encourages a better benchmark discipline—measure time to first token, tail latency, and memory across prompt lengths, not just generated tokens per second.<br><br>Second, AI performance remains constrained by non-model infrastructure. NVIDIA/warp connects Python-based development with GPU-accelerated simulation, robotics, and machine learning, which matters for building faster embodied-AI test environments. JoltPhysics, used in major games, offers a useful reference point for mature rigid-body simulation. Meanwhile, simdjson parses gigabytes of JSON per second and is used by Milvus, ClickHouse, and others. For RAG and vector-search pipelines, ingestion, serialization, and parsing can become the bottleneck before model quality does. Optimization should therefore cover models, data movement, and simulation environments together.
   </div>
 </div>
 
 <div class="card">
   <h2>💡 实践启发</h2>
-  <div>- 开展长提示词剪枝评测：优先复现ReBound，统一对比首token延迟与任务精度，理由是免训练路线更易低成本试点。<br>- 用Warp搭建仿真沙盒：先在GPU环境验证机器人控制策略，理由是可减少高成本的真机试错。<br>- 为Whisper建立领域测试集：纳入专业术语和噪声样本，理由是上榜热度不等于业务场景准确率。<br>- 审慎试点AI瑜伽辅助：先做动作记录和一般性提醒，理由是健康应用必须保留隐私与医疗安全边界。</div>
+  <div>1. 做一组 prefill 专项基准：按短、中、长提示词记录 TTFT、P95 延迟和显存。理由：先确认瓶颈在预填充还是解码，避免盲目剪枝。<br>2. 评估 ReBound 类免训练方案：在同一硬件上做开启/关闭对照并保留精度回归测试。理由：免训练降低试错成本，但仍需验证质量损失。<br>3. 给 RAG 摄取链路分段计时：分别测量 JSON 解析、分块、嵌入和入库。理由： simdjson 的广泛应用说明数据通路可能先于模型成为瓶颈。<br>4. 用 Whisper 快速做本地语音入口：先覆盖会议转写或语音指令，再外加说话人分离和权限控制。理由：不必自训模型即可验证真实需求。<br>5. 用 Warp 做一个最小仿真原型：只选一个碰撞或抓取场景，并记录仿真速度与可复现性。理由：小场景足以判断 GPU 仿真是否改善机器人迭代效率。<br>6. 为高风险输出增加机器检查：代码先跑测试，数学结论优先保留证书或形式化证明。理由：Lean 4 案例说明可机器复核的保证强于自然语言保证。</div>
   <div class="en">
     <div class="en-title">English</div>
-    - Benchmark long-prompt pruning: reproduce ReBound where possible and measure time-to-first-token alongside task accuracy, because training-free methods are cheaper to pilot.<br>- Build a simulation sandbox with Warp: validate robot control policies on GPUs before hardware trials, reducing expensive real-world iteration.<br>- Create a domain test set for Whisper: include specialist terminology and noisy audio, because repository popularity does not guarantee business accuracy.<br>- Pilot AI yoga assistance cautiously: start with movement logging and general reminders, preserving privacy and clear non-medical safety boundaries.
+    1. Benchmark prefill separately: measure TTFT, P95 latency, and memory across short, medium, and long prompts. Rationale: confirm the bottleneck before pruning.<br>2. Evaluate ReBound-style training-free methods with paired A/B runs on identical hardware, plus quality regression tests. Rationale: low deployment friction does not eliminate quality risk.<br>3. Instrument RAG ingestion stage by stage: JSON parsing, chunking, embedding, and indexing. Rationale: simdjson’s adoption shows data movement can bottleneck pipelines before model inference.<br>4. Prototype a local Whisper voice interface for meeting transcription or voice commands, adding diarization and access controls as needed. Rationale: validate demand without training a speech model.<br>5. Build one minimal Warp simulation around a single collision or grasping task, tracking throughput and reproducibility. Rationale: a narrow test reveals whether GPU simulation improves iteration speed.<br>6. Add machine-checkable gates to high-risk outputs: tests for code and certificates or formal proofs for mathematical claims where feasible. Rationale: machine-verifiable evidence is stronger than plausible natural-language assurance.
   </div>
 </div>
 
@@ -125,7 +125,7 @@ Representations of Boolean functions are subject to a tradeoff between their suc
 </div>
 
 <footer style="text-align:center;color:#555;margin-top:40px">
-  生成于 2026-12-30 08:00 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+  生成于 2026-12-30 08:01 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
 </footer>
 </body>
 </html>
