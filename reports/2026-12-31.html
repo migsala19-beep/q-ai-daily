@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 | 2026-12-31</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:800px;margin:0 auto;padding:20px;background:#0a0a12;color:#e8e8e8;line-height:1.7}
+h1{color:#00d4aa;border-bottom:2px solid #00d4aa;padding-bottom:10px}
+h2{color:#00d4aa;margin-top:32px;font-size:1.3em}
+h3{color:#888;margin-top:24px;font-size:1em;border-bottom:1px solid #333;padding-bottom:6px}
+.card{background:#12121e;border-radius:14px;padding:20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,212,170,0.08)}
+a{color:#4ecdc4;text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:20px;list-style:none}
+li{margin:8px 0}
+li::before{content:"•";color:#00d4aa;margin-right:8px}
+.back{display:inline-block;margin-bottom:20px;color:#888}
+.tag{display:inline-block;background:#00d4aa20;color:#00d4aa;padding:2px 10px;border-radius:20px;font-size:12px;margin-right:6px}
+.empty{color:#666;font-style:italic}
+.en{color:#999;font-size:14px;margin-top:10px;padding:10px 0;border-top:1px dashed #333}
+.en-title{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.source-count{display:inline-block;background:#1a1a2e;color:#888;padding:2px 8px;border-radius:12px;font-size:12px;margin-left:8px}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← 返回首页</a>
+<h1>🔔 AI 日报 — 2026-12-31</h1>
+<div style="margin-bottom:20px">
+  <span class="tag">中英对照</span>
+  <span class="tag">执行摘要</span>
+  <span class="tag">深度研究</span>
+  <span class="tag">实践启发</span>
+</div>
+
+<div class="card">
+  <h2>📊 执行摘要</h2>
+  <div>- 多智能体路由走向规模化<br>- 智能体评估重审结果与合规<br>- 决策方法可被模型推断<br>- 训练与仿真基础设施升温<br>- 药物设计强化几何约束</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - Multi-agent routing is moving toward production scale.<br>- Agent evaluation is rethinking outcomes versus SOP compliance.<br>- Learned networks can infer decision methods and parameters.<br>- Training and simulation infrastructure remain strategic foundations.<br>- Drug-design diffusion is gaining stronger geometric supervision.
+  </div>
+</div>
+
+<div class="card">
+  <h2>🔬 深度研究报告</h2>
+  <div>趋势一：多智能体进入“规模化与可信度”双瓶颈阶段。《How Many Agents Can an LLM Route Over?》指出，将全部子代理列入函数调用或提示词会受上下文限制，路由必须同时权衡准确率、延迟与成本。因此，工具检索、分层路由和按需加载，比单纯增加代理数量更关键。《The Label Is Not the Truth》则区分“任务成功”与“符合SOP”，提醒企业审慎使用LLM裁判：它可以支持审计与版本发布，但标签并非真相，评估应同时覆盖业务结果、操作流程和人工抽检。<br><br>趋势二：专用基础设施与领域先验共同构成竞争力。NVIDIA/Megatron-LM覆盖分布式预训练和后训练，NVIDIA/warp服务GPU仿真、机器人与机器学习，二者分别对应模型生产和物理世界验证。ScattSBDD进一步表明，在药物设计等高风险领域，把几何结构写入扩散模型的去噪目标，可能比单纯扩大模型更重要。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    Trend one: multi-agent systems face two connected bottlenecks—scale and trustworthiness. “How Many Agents Can an LLM Route Over?” highlights why listing every sub-agent in native function calling or prompts breaks down as context is consumed. Production routing therefore needs to optimize accuracy, latency, and cost together, favoring tool retrieval, hierarchical routing, and on-demand loading over simply adding more agents. “The Label Is Not the Truth” adds a governance dimension by distinguishing successful outcomes from SOP compliance. LLM judges may support audit and release workflows, but their labels should not be treated as ground truth; outcome metrics, process checks, and human review remain necessary.<br><br>Trend two: durable advantage increasingly comes from specialized infrastructure plus domain priors. NVIDIA’s Megatron-LM addresses distributed pre-training and post-training, while Warp targets GPU-accelerated simulation, robotics, and machine learning, connecting model production with physical-world validation. ScattSBDD reinforces the domain-prior argument by supervising ligand geometry during diffusion denoising. In scientific applications, encoding meaningful structure into the learning objective can matter as much as model scale.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💡 实践启发</h2>
+  <div>- 建立分层路由原型：用工具检索加二级路由替代全量注入，以准确率、P95延迟和单次成本联合验收。<br>- 拆分评估标签：分别记录任务结果与SOP合规，并人工复核争议样本，避免LLM裁判把“不合规但有效”误判为失败。<br>- 做训练栈基准测试：固定模型和数据，用Megatron-LM比较不同并行策略的吞吐、显存占用与故障恢复成本。<br>- 先仿真后真机：用Warp搭建GPU并行实验环境，验证机器人策略的稳定性后再投入真机测试。<br>- 把领域约束写进损失函数：参考ScattSBDD，在科学生成任务中优先测试几何或物理约束，而非只调整模型规模。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - Prototype hierarchical routing: combine tool retrieval with a second-stage router, and evaluate accuracy, P95 latency, and cost per request together.<br>- Separate evaluation labels: score task outcomes and SOP compliance independently, with human review of disputed cases, so useful non-standard paths are not automatically marked as failures.<br>- Benchmark the training stack: hold model and data constant, then compare Megatron-LM parallelization strategies on throughput, memory use, and recovery cost.<br>- Simulate before deploying to hardware: use Warp to build GPU-parallel experiments and validate policy stability before running physical robot tests.<br>- Encode domain constraints in the objective: following ScattSBDD’s direction, test geometric or physical constraints in scientific generation tasks before simply scaling model size.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💬 原始资讯</h2>
+
+  <h3>GitHub Trending <span class="source-count">8 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://github.com/GyulyVGC/sniffnet" target="_blank" style="font-weight:600">GyulyVGC/sniffnet</a>
+            <span style="color:#888;font-size:13px"> — Comfortably monitor your network traffic 🕵️‍♂️</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/poteto/hiring-without-whiteboards" target="_blank" style="font-weight:600">poteto/hiring-without-whiteboards</a>
+            <span style="color:#888;font-size:13px"> — ⭐️ Companies that don't have a broken hiring process</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/psf/black" target="_blank" style="font-weight:600">psf/black</a>
+            <span style="color:#888;font-size:13px"> — The uncompromising Python code formatter</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/jrouwe/JoltPhysics" target="_blank" style="font-weight:600">jrouwe/JoltPhysics</a>
+            <span style="color:#888;font-size:13px"> — A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/NVIDIA/Megatron-LM" target="_blank" style="font-weight:600">NVIDIA/Megatron-LM</a>
+            <span style="color:#888;font-size:13px"> — Framework for distributed pre-training and post-training of generative AI models.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/NVIDIA/warp" target="_blank" style="font-weight:600">NVIDIA/warp</a>
+            <span style="color:#888;font-size:13px"> — A Python framework for GPU-accelerated simulation, robotics, and machine learning.</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/MAZHARMIK/Interview_DS_Algo" target="_blank" style="font-weight:600">MAZHARMIK/Interview_DS_Algo</a>
+            <span style="color:#888;font-size:13px"> — Super Repository for Coding Interview Preperation</span>
+        </li><li style="margin:12px 0">
+            <a href="https://github.com/rustdesk/rustdesk" target="_blank" style="font-weight:600">rustdesk/rustdesk</a>
+            <span style="color:#888;font-size:13px"> — An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</span>
+        </li></ul>
+
+  <h3>arXiv 论文 <span class="source-count">6 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.45468" target="_blank" style="font-weight:600">Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.45468v1 Announce Type: new 
+Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usu</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.45484" target="_blank" style="font-weight:600">How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.45484v1 Announce Type: new 
+With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all s</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.45506" target="_blank" style="font-weight:600">The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.45506v1 Announce Type: new 
+Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distin</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.45519" target="_blank" style="font-weight:600">ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.45519v1 Announce Type: new 
+Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.45553" target="_blank" style="font-weight:600">An AI-Augmented Holistic Approach to Building Maintenance</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.45553v1 Announce Type: new 
+In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quali</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.45556" target="_blank" style="font-weight:600">ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.45556v1 Announce Type: new 
+This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation an</span>
+        </li></ul>
+
+  <h3>HuggingFace Papers <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>大厂博客 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+</div>
+
+<footer style="text-align:center;color:#555;margin-top:40px">
+  生成于 2026-12-31 08:00 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+</footer>
+</body>
+</html>
