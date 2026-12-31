@@ -585,6 +585,6 @@
   },
   {
     "date": "2026-12-31",
-    "summary": "### 执行摘要\n中文：\n- 多智能体路由走向规模化\n- 智能体评估重审结果与合规\n- 决策方法可被模型推断\n- 训练与仿真基础设施升温\n- 药物设计强化几何约束\n\nEnglish:\n- Multi-agent routing is moving toward production scale.\n- Agent evaluation is rethinking outcomes versus SO"
+    "summary": "### 执行摘要\n中文：\n- 多智能体路由规模瓶颈显现\n- LLM评审须区分结果与合规\n- 几何散射提升药物扩散设计\n- PFN实现决策方法自适应推断\n- 英伟达训练与仿真框架上榜\n\nEnglish:\n- Multi-agent routing at scale emerges as a key bottleneck.\n- LLM judges must separate SOP complian"
   }
 ]
