@@ -586,5 +586,9 @@
   {
     "date": "2026-12-31",
     "summary": "### 执行摘要\n中文：\n- 多智能体路由规模瓶颈显现\n- LLM评审须区分结果与合规\n- 几何散射提升药物扩散设计\n- PFN实现决策方法自适应推断\n- 英伟达训练与仿真框架上榜\n\nEnglish:\n- Multi-agent routing at scale emerges as a key bottleneck.\n- LLM judges must separate SOP complian"
+  },
+  {
+    "date": "2027-01-01",
+    "summary": "### 执行摘要\n中文：\n- 领域智能体走向流程执行\n- 材料模拟强调工作流基准\n- 可执行指南规范临床决策\n- “先学后考”成新评测范式\n\nEnglish:\n- Domain agents are moving toward workflow execution.\n- Materials simulation research emphasizes benchmarks and workflow"
   }
 ]

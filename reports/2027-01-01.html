@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 | 2027-01-01</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:800px;margin:0 auto;padding:20px;background:#0a0a12;color:#e8e8e8;line-height:1.7}
+h1{color:#00d4aa;border-bottom:2px solid #00d4aa;padding-bottom:10px}
+h2{color:#00d4aa;margin-top:32px;font-size:1.3em}
+h3{color:#888;margin-top:24px;font-size:1em;border-bottom:1px solid #333;padding-bottom:6px}
+.card{background:#12121e;border-radius:14px;padding:20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,212,170,0.08)}
+a{color:#4ecdc4;text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:20px;list-style:none}
+li{margin:8px 0}
+li::before{content:"•";color:#00d4aa;margin-right:8px}
+.back{display:inline-block;margin-bottom:20px;color:#888}
+.tag{display:inline-block;background:#00d4aa20;color:#00d4aa;padding:2px 10px;border-radius:20px;font-size:12px;margin-right:6px}
+.empty{color:#666;font-style:italic}
+.en{color:#999;font-size:14px;margin-top:10px;padding:10px 0;border-top:1px dashed #333}
+.en-title{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.source-count{display:inline-block;background:#1a1a2e;color:#888;padding:2px 8px;border-radius:12px;font-size:12px;margin-left:8px}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← 返回首页</a>
+<h1>🔔 AI 日报 — 2027-01-01</h1>
+<div style="margin-bottom:20px">
+  <span class="tag">中英对照</span>
+  <span class="tag">执行摘要</span>
+  <span class="tag">深度研究</span>
+  <span class="tag">实践启发</span>
+</div>
+
+<div class="card">
+  <h2>📊 执行摘要</h2>
+  <div>- 领域智能体走向流程执行<br>- 材料模拟强调工作流基准<br>- 可执行指南规范临床决策<br>- “先学后考”成新评测范式</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - Domain agents are moving toward workflow execution.<br>- Materials simulation research emphasizes benchmarks and workflows.<br>- Executable guidelines could make clinical decisions more consistent and auditable.<br>- Open-book “study then test” evaluation brings compute and preparation costs into focus.
+  </div>
+</div>
+
+<div class="card">
+  <h2>🔬 深度研究报告</h2>
+  <div>今日有效信号主要来自 arXiv，主线是智能体从通用问答转向专业知识与可验证流程。第一，领域落地正从“模型知道什么”转向“能否规范地完成任务”。Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations（https://arxiv.org/abs/2612.47202）面向计算凝聚态物理与材料模拟评估所需能力，提示竞争焦点包括工作流、工具调用与领域基准。Executable guideline graphs improve large language model decision making in acute myeloid leukaemia（https://arxiv.org/abs/2612.47207）通过 AMLbench 考察病例评估和管理建议，并验证可执行指南支持能否提高“知识到行动”的保真度。两者共同指向：高风险场景需要显式约束、可检查步骤与领域证据，而非只依赖模型自述。<br><br>第二，“先学习、后应考”拓宽了能力评测。Machine Studying（https://arxiv.org/abs/2612.47254）让智能体仅凭原始语料准备新领域，再进行开卷测试；其设定也指出，推理扩展能把更多算力转化为准确率。因此，企业评估知识型智能体时，不应只看最终正确率，还应衡量准备成本、检索效率，以及不同算力预算下的收益，区分真正的领域适应能力与单纯的算力投入。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    Today’s strongest signals come from arXiv and point toward domain-specific agents evaluated through verifiable workflows rather than general question-answering alone. First, the competitive unit is shifting from “what the model knows” to “whether it can complete a constrained procedure reliably.” Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations (https://arxiv.org/abs/2612.47202) examines capabilities needed in computational condensed-matter physics and materials simulations, highlighting workflows, tool use, and domain benchmarks. Similarly, Executable guideline graphs improve large language model decision making in acute myeloid leukaemia (https://arxiv.org/abs/2612.47207) uses AMLbench to assess case-specific clinical assessments and management recommendations, testing whether executable guideline support improves knowledge-to-action fidelity. Together, these studies suggest that high-stakes deployments need explicit process constraints, inspectable steps, and domain evidence—not just persuasive model explanations.<br><br>Second, Machine Studying (https://arxiv.org/abs/2612.47254) introduces an evaluation in which an agent prepares for a novel domain from a raw corpus and is later tested open-book. Its framing also recognizes that inference scaling can convert additional compute into higher accuracy. Enterprise evaluations should therefore measure preparation cost, retrieval efficiency, and accuracy across compute budgets, separating genuine domain adaptation from improvements bought with more inference compute.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💡 实践启发</h2>
+  <div>- 先建30—50个真实业务任务的小基准，并记录标准答案与失败类型；理由：小样本也能快速暴露流程缺陷，避免凭演示效果上线。<br>- 将核心 SOP 转成可执行流程图，在关键节点加入规则校验和人工审批；理由：借鉴可执行指南思路，让决策过程可回放、可审计。<br>- 在准确率之外增加“准备耗时、语料规模、推理 token 数”指标；理由：区分模型学会应对任务与单纯依靠更多算力答对。<br>- 对科研或高风险工具调用采用沙箱、最小权限和结果复核；理由：智能体执行链路越长，权限隔离与确定性校验越能控制风险。</div>
+  <div class="en">
+    <div class="en-title">English</div>
+    - Build a 30–50-case pilot benchmark with reference answers and labeled failure modes; even a small set can reveal workflow defects before a polished demo drives a premature launch.<br>- Convert core SOPs into executable graphs with rule checks and human approval at critical nodes; borrowing from guideline-graph research makes decisions easier to replay, inspect, and audit.<br>- Track preparation time, corpus size, and inference-token usage alongside accuracy; these metrics help distinguish learned domain adaptation from improvements purchased through extra compute.<br>- Run research or other high-risk tool use inside sandboxes with least-privilege permissions and independent result checks; longer execution chains require stronger isolation and deterministic validation to limit operational risk.
+  </div>
+</div>
+
+<div class="card">
+  <h2>💬 原始资讯</h2>
+
+  <h3>GitHub Trending <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>arXiv 论文 <span class="source-count">6 items</span></h3>
+  <ul><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.47202" target="_blank" style="font-weight:600">Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.47202v1 Announce Type: new 
+Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical p</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.47203" target="_blank" style="font-weight:600">Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.47203v1 Announce Type: new 
+How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resou</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.47207" target="_blank" style="font-weight:600">Executable guideline graphs improve large language model decision making in acute myeloid leukaemia</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.47207v1 Announce Type: new 
+Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executab</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.47254" target="_blank" style="font-weight:600">Machine Studying</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.47254v1 Announce Type: new 
+We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Ag</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.47265" target="_blank" style="font-weight:600">Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.47265v1 Announce Type: new 
+Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this</span>
+        </li><li style="margin:12px 0">
+            <a href="https://arxiv.org/abs/2612.47277" target="_blank" style="font-weight:600">Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents</a>
+            <span style="color:#888;font-size:13px"> — arXiv:2612.47277v1 Announce Type: new 
+Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, w</span>
+        </li></ul>
+
+  <h3>HuggingFace Papers <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+
+  <h3>大厂博客 <span class="source-count">0 items</span></h3>
+  <ul><li class="empty">暂无数据</li></ul>
+</div>
+
+<footer style="text-align:center;color:#555;margin-top:40px">
+  生成于 2027-01-01 08:01 | Q虾 AI 助手 | <a href="../index.html">查看历史报告</a>
+</footer>
+</body>
+</html>
